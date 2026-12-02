@@ -1,23 +1,17 @@
 {
-    "date": "Tuesday, 01 December 2026",
+    "date": "Wednesday, 02 December 2026",
     "story": {
-        "brand": "Airbnb",
-        "campaign": "Belong Anywhere",
-        "story": "Airbnb stopped marketing 'cheap places to stay' and started marketing 'living like a local'. They shifted the focus from the utility of the room to the identity of the traveler.",
-        "lesson": "Sell the transformation, not the transaction.",
-        "seed": "airbnb12"
+        "brand": "Zomato",
+        "campaign": "The 'Mood' Notification",
+        "story": "Instead of generic 'Hungry?' notifications, Zomato used AI to predict user mood based on weather and time. A rainy Tuesday automatically triggered 'Chai & Pakoda' prompts.",
+        "lesson": "Hyper-contextual triggers beat generic personalization.",
+        "seed": "zomato1"
     },
     "news": [
         {
-            "title": "Queensland elevates India to core market strategy; targets 100,000 Indian visitors by 2030 - Travel Trends Today",
-            "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORkhMQlVKX2FZTGZVWm1MMnFISXhKNkNLTjU4bEZQVUVIX3g3cm5qejNZV1ZxbUN1Ty1MSEl6bzVxLXdYLVprb0MtUVREcklFVDVIakt3VDRLWXZydnQ5QlpSU01DZ3Y1QUdGUDlTWWdNZkg0UllqWFJUUkt0a1doSWpGVmlST1U3ZmtSa2ZVWXR6SVREYWNBX3NTM3V6QnVxMVJ2X0djZ1l2LVkwZjBYTW9vd2VoUUliOFdiMWh3?oc=5",
-            "source": "Travel Trends Today",
-            "category": "Strategy"
-        },
-        {
-            "title": "How to Choose the Top Digital Marketing Company in India (2026 Guide) - www.indiagazette.com",
-            "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOV1N3Y01fOWhfMm5RWlloU0ZBaUVkS3V4Qk1sREJIU0Z4R2pYbG1tX3B5dVcxakw5X2VmNEU0cWNPNkQ2QktnQUpkaVEzeTd6bkxlUFFZcGFTNmlSRkQtZWNSbFJTRGRBZ2FXUDNIN2lKajBvZl9KSGNRSzlkbXZ3SmducTZZN01JRTRnSy1FclJ0UjZRM011RzQyMXV5Z1ItdW9nQjNyZUdGbThJdFh0Rg?oc=5",
-            "source": "www.indiagazette.com",
+            "title": "India\u2019s strategy consulting market could quadruple to $6\u20137 billion: Redseer - Storyboard18",
+            "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZVlvbmNTVm1zV2lvd01CakJ4bDl0OElFcXU2cExyNUJGQWx3dFd1LUVHMl90MWNsVFJQdWpqMnljSktVWFNjalJSQ2xnWWFUTzFXU25uR2U4WU1uNm51cWVHekotN0VGdjB3MklqeWVzNS1wN0NCY0d4U28xX1h5cHgyMEtERl8zc3BmZHhKa1lOYmIxTHA5Nm9kLUt0VzNPWUFpR0ZYa05JS1NRbWo5SWJwZ1lRVHl6Nk9JZTNVUEhYczEzTzBr0gHMAUFVX3lxTE1WQWJYMllvMllyQ3VwdnMxNldoTDBkb2NkY3ZKWjRvN19UdjVFdy1iN2RKd0pyVVRGRzh1QzZzM05STTctUDlXOWJlS1hjdHB4Ylk4NXBxNzl5dDd6UlNyYnZwMjI1a3I3X2xSc2pQVkdzRWdMOEUxd2dFQ2NETmVSaDN4TFdGN2dQTEpPYUFIUFRLVG5ETGEzUVJQT1EzbUJOWEdiSDdEWWlkQzBvMHdvSXpTY2F0Y0JVZnVMVHhXNFNVWlZkMHFUOVM1Rg?oc=5",
+            "source": "Storyboard18",
             "category": "Strategy"
         },
         {
@@ -27,16 +21,16 @@
             "category": "Strategy"
         },
         {
-            "title": "Gunjit Jain joins Apple as Head of Marketing, India - Exchange4Media",
-            "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdzV1UmIzOGZ6U1R3cWtoVml2dHVfS2xHZmRFWC1EdjVRVmlFUllKQWxETTJRMzQwZTRJc3hPejVVNllqRDMtamdOMUtvdllJS1U1LXBqNmUwVVhTNlJ6bkRmRkJmb2RTSFpESkFpU2trWmRpbFB4SHlzYUdJMzdKbkRvTVk0WEdwalRCRk9FSUFJVXczVXRwYi1CY3A0WThOSl9QQUJjZ0ZDbXd2MEFfNzlUUzU?oc=5",
-            "source": "Exchange4Media",
+            "title": "Global Tourism Brands Need Patience & A Long-term Strategy In India - Everything Experiential",
+            "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeGMxOThmQUt5dVF0Ti1ZQkY2MmNPZHFkQnVoR0doanRrVEwtTUFreVRvekVVekpHTlZHdHBZT2tBREVFcXJteVNNaTdDSGxQcHZMc0plVXN3Q3RMSFY0eWJkUXI0YUhYeDZJMDNmTDJWLVZYcnEzcFFZTUtJVG94ZkNnNW1FYTZybGVPb3hwWURVZm00eHhwU1V6WUJoakhPdmpObXotZ0V3dmRqenlacnNuR3E3QQ?oc=5",
+            "source": "Everything Experiential",
             "category": "Strategy"
         },
         {
-            "title": "How India Shops Online 2026 - Bain & Company",
-            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1saVlLYy16V25zV0pGam0wU2ozVkZEUmRQVElScWszaTlqV3M0MjlKUEd3bjVEX2owd2VWcHdBQnhPWEViaGc4ZFJabnN5eGk4a3dydFBjRnZheVBFM1QtWWYzZjFiYUNNb3c?oc=5",
-            "source": "Bain & Company",
-            "category": "Retail"
+            "title": "India\u2019s 100 Rising Leaders in the Independent Agencies Ecosystem \u2013 Edition 2026 - Indian Startup Times",
+            "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTmlGNHZzUm5DaVhDLWpMOE1aelFZMTRVZGZZQklENGhiUFVZUTN0MFh1R1ZVMHFXMUUyU3l5T2wzV1lDNTl4RjdsanZKbTNnVzVHWVc4ai1jeTE5ZVZ4dzEtQ1FNMjZSUVhzNExJXzFHNzlDTXFHd2x6cFpTQzRhd0F2M1dRMGlYakh2WURHWVJWZEtjMUtsWTFFS05zSndUdC04TDRUVGNwekNGLVdNbmFyUF9sUUFV?oc=5",
+            "source": "Indian Startup Times",
+            "category": "Strategy"
         },
         {
             "title": "Small Carts, Big Business: How India Shopped This Diwali - Open Magazine",
@@ -51,28 +45,34 @@
             "category": "Retail"
         },
         {
-            "title": "10 Ecommerce trends shaping online shopping in 2026 - Salesforce",
-            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB0NEVuNVByM2d6MzVLdG5BUEhsZS11VGJGSEgwaXZteG5DU1RoV1BoUzBubGI1d0lWVlVwWUtoVXlERFFSUWZCNTJWLWRLaVA5Wkx2M3hrUFh4WE5mNnJlWnp3?oc=5",
-            "source": "Salesforce",
+            "title": "How India Shops Online 2026 - Bain & Company",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1saVlLYy16V25zV0pGam0wU2ozVkZEUmRQVElScWszaTlqV3M0MjlKUEd3bjVEX2owd2VWcHdBQnhPWEViaGc4ZFJabnN5eGk4a3dydFBjRnZheVBFM1QtWWYzZjFiYUNNb3c?oc=5",
+            "source": "Bain & Company",
+            "category": "Retail"
+        },
+        {
+            "title": "India\u2019s e-commerce map is expanding, but where does value lie? - SME Futures",
+            "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQajZOTmJBTC1wdlRhU000WTNvVnRfOFJOdDdVRXYxRHprckJiLU1PMGZabzR4aXo4WE5lVTRfZ0I1TEFuR1NzZXlvUmNtelg5bnRqLWduSS13aGcxUWRGcUZCbFloT0hoNzdBS3NPeFppT2NGYmtaRENTdV9LcDF1V3NPV0xRUWM5dG53?oc=5",
+            "source": "SME Futures",
             "category": "Retail"
         }
     ],
     "learning": {
         "brand": {
-            "topic": "Zero-Party Data",
-            "desc": "Data a customer intentionally shares with a brand (e.g., via a quiz) is replacing cookies as the gold standard of targeting."
+            "topic": "De-Influencing",
+            "desc": "The trend where creators tell followers what *not* to buy. Brands must focus on product durability over hype."
         },
         "ecom": {
-            "topic": "Returnless Refunds",
-            "desc": "Amazon/Walmart now refund cheap items without asking for a return to save shipping costs. A logic shift for logistics."
+            "topic": "Visual Search",
+            "desc": "Gen Z is searching with images (Google Lens), not text. SEO now requires high-res, labeled product photography."
         }
     },
     "quiz": {
-        "q": "What is a 'Dark Post'?",
+        "q": "What is 'Share of Voice' (SOV)?",
         "options": [
-            "Unpublished targeted social ad",
-            "Negative brand review",
-            "Night-mode content"
+            "Brand visibility vs competitors",
+            "Total social shares",
+            "Volume of audio ads"
         ],
         "a": 0
     }
