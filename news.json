@@ -1,19 +1,13 @@
 {
-    "date": "Wednesday, 02 December 2026",
+    "date": "Thursday, 03 December 2026",
     "story": {
-        "brand": "Zomato",
-        "campaign": "The 'Mood' Notification",
-        "story": "Instead of generic 'Hungry?' notifications, Zomato used AI to predict user mood based on weather and time. A rainy Tuesday automatically triggered 'Chai & Pakoda' prompts.",
-        "lesson": "Hyper-contextual triggers beat generic personalization.",
-        "seed": "zomato1"
+        "brand": "Cred",
+        "campaign": "Indiranagar Ka Gunda",
+        "story": "Cred purposefully used 'anti-casting'\u2014putting a historically calm celebrity (Rahul Dravid) in an angry, chaotic role. This contrast created instant, viral meme material.",
+        "lesson": "Disruption happens when you break an established archetype.",
+        "seed": "cred2"
     },
     "news": [
-        {
-            "title": "India\u2019s strategy consulting market could quadruple to $6\u20137 billion: Redseer - Storyboard18",
-            "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZVlvbmNTVm1zV2lvd01CakJ4bDl0OElFcXU2cExyNUJGQWx3dFd1LUVHMl90MWNsVFJQdWpqMnljSktVWFNjalJSQ2xnWWFUTzFXU25uR2U4WU1uNm51cWVHekotN0VGdjB3MklqeWVzNS1wN0NCY0d4U28xX1h5cHgyMEtERl8zc3BmZHhKa1lOYmIxTHA5Nm9kLUt0VzNPWUFpR0ZYa05JS1NRbWo5SWJwZ1lRVHl6Nk9JZTNVUEhYczEzTzBr0gHMAUFVX3lxTE1WQWJYMllvMllyQ3VwdnMxNldoTDBkb2NkY3ZKWjRvN19UdjVFdy1iN2RKd0pyVVRGRzh1QzZzM05STTctUDlXOWJlS1hjdHB4Ylk4NXBxNzl5dDd6UlNyYnZwMjI1a3I3X2xSc2pQVkdzRWdMOEUxd2dFQ2NETmVSaDN4TFdGN2dQTEpPYUFIUFRLVG5ETGEzUVJQT1EzbUJOWEdiSDdEWWlkQzBvMHdvSXpTY2F0Y0JVZnVMVHhXNFNVWlZkMHFUOVM1Rg?oc=5",
-            "source": "Storyboard18",
-            "category": "Strategy"
-        },
         {
             "title": "Should brands follow Unilever\u2019s creator-led marketing strategy? - Campaign India",
             "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSEtnTHREajlCYzlyYmc1bHJ6WF90SmVUY1NBNl85YWtTZHJUYWNTdXB2NjUyUUdiT0h1aURzTi1WbWY0X0ZPLWFBUm1UZnVrQ0dxeDFUT0xQYm9PaTBDd1FfSEE4MUN5REZkWXJvV2RkMHA1cGtjOXNnU1JTX0Vxa0RUeEhqeEx5Qktua29DaXBtcXpxdXY1WE1LdEtyNTkyZ3F5RjQxQnpmdVE1V2htdC1KMEZ6a3haclVESld1YW5weWlf?oc=5",
@@ -21,16 +15,28 @@
             "category": "Strategy"
         },
         {
-            "title": "Global Tourism Brands Need Patience & A Long-term Strategy In India - Everything Experiential",
-            "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeGMxOThmQUt5dVF0Ti1ZQkY2MmNPZHFkQnVoR0doanRrVEwtTUFreVRvekVVekpHTlZHdHBZT2tBREVFcXJteVNNaTdDSGxQcHZMc0plVXN3Q3RMSFY0eWJkUXI0YUhYeDZJMDNmTDJWLVZYcnEzcFFZTUtJVG94ZkNnNW1FYTZybGVPb3hwWURVZm00eHhwU1V6WUJoakhPdmpObXotZ0V3dmRqenlacnNuR3E3QQ?oc=5",
-            "source": "Everything Experiential",
+            "title": "Queensland elevates India to core market strategy; targets 100,000 Indian visitors by 2030 - Travel Trends Today",
+            "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORkhMQlVKX2FZTGZVWm1MMnFISXhKNkNLTjU4bEZQVUVIX3g3cm5qejNZV1ZxbUN1Ty1MSEl6bzVxLXdYLVprb0MtUVREcklFVDVIakt3VDRLWXZydnQ5QlpSU01DZ3Y1QUdGUDlTWWdNZkg0UllqWFJUUkt0a1doSWpGVmlST1U3ZmtSa2ZVWXR6SVREYWNBX3NTM3V6QnVxMVJ2X0djZ1l2LVkwZjBYTW9vd2VoUUliOFdiMWh3?oc=5",
+            "source": "Travel Trends Today",
             "category": "Strategy"
         },
         {
-            "title": "India\u2019s 100 Rising Leaders in the Independent Agencies Ecosystem \u2013 Edition 2026 - Indian Startup Times",
-            "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTmlGNHZzUm5DaVhDLWpMOE1aelFZMTRVZGZZQklENGhiUFVZUTN0MFh1R1ZVMHFXMUUyU3l5T2wzV1lDNTl4RjdsanZKbTNnVzVHWVc4ai1jeTE5ZVZ4dzEtQ1FNMjZSUVhzNExJXzFHNzlDTXFHd2x6cFpTQzRhd0F2M1dRMGlYakh2WURHWVJWZEtjMUtsWTFFS05zSndUdC04TDRUVGNwekNGLVdNbmFyUF9sUUFV?oc=5",
-            "source": "Indian Startup Times",
+            "title": "India\u2019s strategy consulting market could quadruple to $6\u20137 billion: Redseer - Storyboard18",
+            "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZVlvbmNTVm1zV2lvd01CakJ4bDl0OElFcXU2cExyNUJGQWx3dFd1LUVHMl90MWNsVFJQdWpqMnljSktVWFNjalJSQ2xnWWFUTzFXU25uR2U4WU1uNm51cWVHekotN0VGdjB3MklqeWVzNS1wN0NCY0d4U28xX1h5cHgyMEtERl8zc3BmZHhKa1lOYmIxTHA5Nm9kLUt0VzNPWUFpR0ZYa05JS1NRbWo5SWJwZ1lRVHl6Nk9JZTNVUEhYczEzTzBr0gHMAUFVX3lxTE1WQWJYMllvMllyQ3VwdnMxNldoTDBkb2NkY3ZKWjRvN19UdjVFdy1iN2RKd0pyVVRGRzh1QzZzM05STTctUDlXOWJlS1hjdHB4Ylk4NXBxNzl5dDd6UlNyYnZwMjI1a3I3X2xSc2pQVkdzRWdMOEUxd2dFQ2NETmVSaDN4TFdGN2dQTEpPYUFIUFRLVG5ETGEzUVJQT1EzbUJOWEdiSDdEWWlkQzBvMHdvSXpTY2F0Y0JVZnVMVHhXNFNVWlZkMHFUOVM1Rg?oc=5",
+            "source": "Storyboard18",
             "category": "Strategy"
+        },
+        {
+            "title": "Gunjit Jain joins Apple as Head of Marketing, India - Exchange4Media",
+            "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdzV1UmIzOGZ6U1R3cWtoVml2dHVfS2xHZmRFWC1EdjVRVmlFUllKQWxETTJRMzQwZTRJc3hPejVVNllqRDMtamdOMUtvdllJS1U1LXBqNmUwVVhTNlJ6bkRmRkJmb2RTSFpESkFpU2trWmRpbFB4SHlzYUdJMzdKbkRvTVk0WEdwalRCRk9FSUFJVXczVXRwYi1CY3A0WThOSl9QQUJjZ0ZDbXd2MEFfNzlUUzU?oc=5",
+            "source": "Exchange4Media",
+            "category": "Strategy"
+        },
+        {
+            "title": "Indian Fashion E-Commerce Trends: BFCM Sale Pulse Report 2026 - Storyboard18",
+            "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQb1pOYTR0SVdxMGxxd01jcGotVE9MY1ZQUzN3SGZSQXN1c01senVtWlNfeWhPU3dUbXhpeXZ5TldFem91cWdxeGhzUmF1T3BSM3J1eWpYN1lRNHBrd3hxT2dFWU83Wll5UDAtZjdkWWt2c0ZCb3RMOTZHLTJKTXV4R2pOd2ZWTUE4amV2TVkxcWJxY0JBcDlOUXRIQmpWYmJDTzVFQWZPWFVrR0JiRkYwdlJBLVBYWjFDZENzSnhhcm8zVTBicHNoUVZiOVdXWVFFOFp3ZnRuWmpTdHFYZHN4UkNJVU1lZEgzOG52RnN6d29QSkVhR28xSVVycy1xVUhQbHBueVhVaW9tNjNjZFFTWg?oc=5",
+            "source": "Storyboard18",
+            "category": "Retail"
         },
         {
             "title": "Small Carts, Big Business: How India Shopped This Diwali - Open Magazine",
@@ -39,40 +45,34 @@
             "category": "Retail"
         },
         {
-            "title": "The Festive Commerce Playbook: 12 Trends Driving E\u2011commerce Growth in India - NIQ",
-            "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTlAxX0Q1dVU0Y2VHSHZfSThWZWg0bmtnTnFMbkYtVmd1aWs1ZGZDSHJyNEpNVF91RmlSZmcwaUhUZXhwbFdFenJScDdTX1ZNaFZEVS1QVGgtaWNkeXpEeEhNdnItSjhXU09QSzQyZnAxVkJGQnlOUG9uRzVtTWpJSTVTV3lsdUxYbjM0MXpKY1Vqb09NX3BtUUVmVmRyNXYyOUhUZ3U5LV92ZjYxcFRmaWdvUllyNE1ZWmZSTUtYaU1JMEpZeGc0?oc=5",
-            "source": "NIQ",
-            "category": "Retail"
-        },
-        {
-            "title": "How India Shops Online 2026 - Bain & Company",
-            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1saVlLYy16V25zV0pGam0wU2ozVkZEUmRQVElScWszaTlqV3M0MjlKUEd3bjVEX2owd2VWcHdBQnhPWEViaGc4ZFJabnN5eGk4a3dydFBjRnZheVBFM1QtWWYzZjFiYUNNb3c?oc=5",
-            "source": "Bain & Company",
-            "category": "Retail"
-        },
-        {
             "title": "India\u2019s e-commerce map is expanding, but where does value lie? - SME Futures",
             "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQajZOTmJBTC1wdlRhU000WTNvVnRfOFJOdDdVRXYxRHprckJiLU1PMGZabzR4aXo4WE5lVTRfZ0I1TEFuR1NzZXlvUmNtelg5bnRqLWduSS13aGcxUWRGcUZCbFloT0hoNzdBS3NPeFppT2NGYmtaRENTdV9LcDF1V3NPV0xRUWM5dG53?oc=5",
             "source": "SME Futures",
+            "category": "Retail"
+        },
+        {
+            "title": "2025 Social Commerce Trends - DHL",
+            "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORG42VHhiRlpBeTRCdFY1aC1tXy14Z0VmQTZIR2tQbjNlQzB4OE8tZEkwcnlfZWh0a0NrLUVnWEpvT1JGd3llTlJPa1lnNTQxX1plbjloX044NzkxcDBULWRqM2xRZGhWTEpCYkNmTHd4LTQ3akUyUTFXLVhRM1BTNHVDbnppamt6eklpbXNEdUtLeGlUcnQxVk83dnBLZVYxVGs3dnE2UC1JUW8?oc=5",
+            "source": "DHL",
             "category": "Retail"
         }
     ],
     "learning": {
         "brand": {
-            "topic": "De-Influencing",
-            "desc": "The trend where creators tell followers what *not* to buy. Brands must focus on product durability over hype."
+            "topic": "Sonic Branding",
+            "desc": "Netflix's 'Ta-dum' is worth millions. Brands are now trademarking 3-second audio cues for a screenless future."
         },
         "ecom": {
-            "topic": "Visual Search",
-            "desc": "Gen Z is searching with images (Google Lens), not text. SEO now requires high-res, labeled product photography."
+            "topic": "Agentic Commerce",
+            "desc": "AI bots are starting to negotiate and buy items on behalf of humans. Marketers must optimize for AI buyers."
         }
     },
     "quiz": {
-        "q": "What is 'Share of Voice' (SOV)?",
+        "q": "What does 'ROAS' stand for?",
         "options": [
-            "Brand visibility vs competitors",
-            "Total social shares",
-            "Volume of audio ads"
+            "Return on Ad Spend",
+            "Rate of Active Sales",
+            "Revenue on Asset Shares"
         ],
         "a": 0
     }
