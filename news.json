@@ -1,13 +1,19 @@
 {
-    "date": "Friday, 04 December 2026",
+    "date": "Saturday, 05 December 2026",
     "story": {
-        "brand": "Nike",
-        "campaign": "Winning Isn't For Everyone",
-        "story": "In 2025, Nike moved away from 'inclusive' messaging back to 'exclusive' grit. They celebrated the ruthless obsession required to win, alienating some to deeply delight their core athletes.",
-        "lesson": "Polarizing messaging builds stronger tribes than neutral messaging.",
-        "seed": "nike3"
+        "brand": "Spotify",
+        "campaign": "Wrapped: The 'Roast'",
+        "story": "Spotify didn't just show data; they assigned a 'Sound Town' and 'Vampire' persona. They playfully roasted users, gamifying data to make sharing a cultural status symbol.",
+        "lesson": "Data is boring. Data identity is viral.",
+        "seed": "spotify4"
     },
     "news": [
+        {
+            "title": "Should brands follow Unilever\u2019s creator-led marketing strategy? - Campaign India",
+            "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSEtnTHREajlCYzlyYmc1bHJ6WF90SmVUY1NBNl85YWtTZHJUYWNTdXB2NjUyUUdiT0h1aURzTi1WbWY0X0ZPLWFBUm1UZnVrQ0dxeDFUT0xQYm9PaTBDd1FfSEE4MUN5REZkWXJvV2RkMHA1cGtjOXNnU1JTX0Vxa0RUeEhqeEx5Qktua29DaXBtcXpxdXY1WE1LdEtyNTkyZ3F5RjQxQnpmdVE1V2htdC1KMEZ6a3haclVESld1YW5weWlf?oc=5",
+            "source": "Campaign India",
+            "category": "Strategy"
+        },
         {
             "title": "Megha Saraswat joins ZEISS India as Head of Strategic Marketing - Exchange4Media",
             "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSWlLRnhxa2E3emlnTXZMdW9mSlZNWnZIcWRBRnNJaEZ5VUduQWNXQzFjbGVYRW5TUl9PWmNTXzdkT0pjeG44amtNTHB3TEdTb0Zmd2xsbEhfbmF3VVVFUEo5aWo1eUlQazJ0U2JUdjNFamxsa2pXSjNHZExXdGZrTTM0YVA5S0o0ZXoyZDFmVnByUlJDN1RhT1NfS1BQbExOVko4dXVVYTUwNWMtd2ZHZ0NHamlOMFIzM2t6Z1BHZjJPaG5zb2c?oc=5",
@@ -15,21 +21,15 @@
             "category": "Strategy"
         },
         {
-            "title": "Zeiss India Names Megha Saraswat As Head Of Strategic Marketing - TradingView",
-            "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPb05jZlVHSWNfUnh0OGt1N3FKN1hDZ3I3WnI2SzQwMmhaNnFud0l5MWJnNmxUMHE2VnloSWdPSFc5dk9wZTR4WFVjS2dMMFpORTBiTUd6LVpNU2lKVnFJWl91UUJOY3F4WTZTSDRSdldnYW9BT2ZxYXFrQWZPOWRKcnd6MEFZVDlsS1pxakhRVEpiVk16QXllNDUzanNBMlBHX0pNZTYyWkZRdlhJLTg3TUY3QXZRak5IMXhOaw?oc=5",
-            "source": "TradingView",
+            "title": "Queensland elevates India to core market strategy; targets 100,000 Indian visitors by 2030 - Travel Trends Today",
+            "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORkhMQlVKX2FZTGZVWm1MMnFISXhKNkNLTjU4bEZQVUVIX3g3cm5qejNZV1ZxbUN1Ty1MSEl6bzVxLXdYLVprb0MtUVREcklFVDVIakt3VDRLWXZydnQ5QlpSU01DZ3Y1QUdGUDlTWWdNZkg0UllqWFJUUkt0a1doSWpGVmlST1U3ZmtSa2ZVWXR6SVREYWNBX3NTM3V6QnVxMVJ2X0djZ1l2LVkwZjBYTW9vd2VoUUliOFdiMWh3?oc=5",
+            "source": "Travel Trends Today",
             "category": "Strategy"
         },
         {
             "title": "ZEISS India appoints Megha Saraswat as Head of Strategic Marketing - IMPACT Magazine",
             "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZnlvRjdFU0hxX0FTV2VwSl90TEtUR1RjLW1UQUo0eFdQOVJMSmFRMXYydjB0RFlHMjgzVkZobUl0SmJGdUF3MWtJVGxBZG91eDNKaVA3ZjBOT083Tmh6VmdkZ0lwQmNsUzJMMV9ZSDEzbVRaSkJKMGNsLS1OczNMSFhIekQ3Q25QRUVDNU5vYjdkRkJsSWl4VC01aVNaV3BZekZub0hiTDJUbDg5bFNPZnotdV9QV08taEJQaDR5cw?oc=5",
             "source": "IMPACT Magazine",
-            "category": "Strategy"
-        },
-        {
-            "title": "Should brands follow Unilever\u2019s creator-led marketing strategy? - Campaign India",
-            "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSEtnTHREajlCYzlyYmc1bHJ6WF90SmVUY1NBNl85YWtTZHJUYWNTdXB2NjUyUUdiT0h1aURzTi1WbWY0X0ZPLWFBUm1UZnVrQ0dxeDFUT0xQYm9PaTBDd1FfSEE4MUN5REZkWXJvV2RkMHA1cGtjOXNnU1JTX0Vxa0RUeEhqeEx5Qktua29DaXBtcXpxdXY1WE1LdEtyNTkyZ3F5RjQxQnpmdVE1V2htdC1KMEZ6a3haclVESld1YW5weWlf?oc=5",
-            "source": "Campaign India",
             "category": "Strategy"
         },
         {
@@ -59,20 +59,20 @@
     ],
     "learning": {
         "brand": {
-            "topic": "Zero-Party Data",
-            "desc": "Data a customer intentionally shares with a brand (e.g., via a quiz) is replacing cookies as the gold standard of targeting."
+            "topic": "De-Influencing",
+            "desc": "The trend where creators tell followers what *not* to buy. Brands must focus on product durability over hype."
         },
         "ecom": {
-            "topic": "Returnless Refunds",
-            "desc": "Amazon/Walmart now refund cheap items without asking for a return to save shipping costs. A logic shift for logistics."
+            "topic": "Visual Search",
+            "desc": "Gen Z is searching with images (Google Lens), not text. SEO now requires high-res, labeled product photography."
         }
     },
     "quiz": {
-        "q": "What is a 'Dark Post'?",
+        "q": "What is 'Share of Voice' (SOV)?",
         "options": [
-            "Unpublished targeted social ad",
-            "Negative brand review",
-            "Night-mode content"
+            "Brand visibility vs competitors",
+            "Total social shares",
+            "Volume of audio ads"
         ],
         "a": 0
     }
