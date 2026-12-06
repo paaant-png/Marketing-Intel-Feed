@@ -1,11 +1,11 @@
 {
-    "date": "Saturday, 05 December 2026",
+    "date": "Sunday, 06 December 2026",
     "story": {
-        "brand": "Spotify",
-        "campaign": "Wrapped: The 'Roast'",
-        "story": "Spotify didn't just show data; they assigned a 'Sound Town' and 'Vampire' persona. They playfully roasted users, gamifying data to make sharing a cultural status symbol.",
-        "lesson": "Data is boring. Data identity is viral.",
-        "seed": "spotify4"
+        "brand": "Liquid Death",
+        "campaign": "Murder Your Thirst",
+        "story": "They took the world's most boring product (water), put it in an aluminum tallboy can that looks like craft beer, and used heavy-metal marketing to make hydration cool.",
+        "lesson": "Packaging and attitude can differentiate a pure commodity.",
+        "seed": "liquid5"
     },
     "news": [
         {
@@ -27,9 +27,9 @@
             "category": "Strategy"
         },
         {
-            "title": "ZEISS India appoints Megha Saraswat as Head of Strategic Marketing - IMPACT Magazine",
-            "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZnlvRjdFU0hxX0FTV2VwSl90TEtUR1RjLW1UQUo0eFdQOVJMSmFRMXYydjB0RFlHMjgzVkZobUl0SmJGdUF3MWtJVGxBZG91eDNKaVA3ZjBOT083Tmh6VmdkZ0lwQmNsUzJMMV9ZSDEzbVRaSkJKMGNsLS1OczNMSFhIekQ3Q25QRUVDNU5vYjdkRkJsSWl4VC01aVNaV3BZekZub0hiTDJUbDg5bFNPZnotdV9QV08taEJQaDR5cw?oc=5",
-            "source": "IMPACT Magazine",
+            "title": "Zeiss India Names Megha Saraswat As Head Of Strategic Marketing - BW Marketing World",
+            "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMkFDMUkwRUpVenJwWHFhY19yQWs4eWEzcVhpSkNxNndZcFUwU0FBeWtDMjlSS1BJUFBFaktVc2pkVnJUalJHMTNySURRZVdtU0NYR2NMMEdOeTRJVHRsS3FSZm9CXzJNS0ctdmR4eW1DN1o1SjNkdXU4aC1TZlVvd0FxTU05Qnlialg1QTFKZ2xxd0RvRWlFTWRrWTNTWkJXQTRXSExBU2huZ2pUYkRzMQ?oc=5",
+            "source": "BW Marketing World",
             "category": "Strategy"
         },
         {
@@ -45,34 +45,34 @@
             "category": "Retail"
         },
         {
-            "title": "The Festive Commerce Playbook: 12 Trends Driving E\u2011commerce Growth in India - NIQ",
-            "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTlAxX0Q1dVU0Y2VHSHZfSThWZWg0bmtnTnFMbkYtVmd1aWs1ZGZDSHJyNEpNVF91RmlSZmcwaUhUZXhwbFdFenJScDdTX1ZNaFZEVS1QVGgtaWNkeXpEeEhNdnItSjhXU09QSzQyZnAxVkJGQnlOUG9uRzVtTWpJSTVTV3lsdUxYbjM0MXpKY1Vqb09NX3BtUUVmVmRyNXYyOUhUZ3U5LV92ZjYxcFRmaWdvUllyNE1ZWmZSTUtYaU1JMEpZeGc0?oc=5",
-            "source": "NIQ",
+            "title": "10 Ecommerce & Logistics Trends in India 2027 (With Statistics) - ClickPost",
+            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBXMmVOM1ZReW16ZEJ3TmJzYWREWDU5ZnJKLVRwcnhoZzlrdThHXzdZcklTbDIyay1YeGRaNTQ1U3djMGRwLXZvV3NvR0R6TG9oZHA3UDEwekRVeTh3SHY4YWhWaWkxMGNOYUJiWHBrMWs2akk?oc=5",
+            "source": "ClickPost",
             "category": "Retail"
         },
         {
-            "title": "How India Shops Online 2026 - Bain & Company",
-            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1saVlLYy16V25zV0pGam0wU2ozVkZEUmRQVElScWszaTlqV3M0MjlKUEd3bjVEX2owd2VWcHdBQnhPWEViaGc4ZFJabnN5eGk4a3dydFBjRnZheVBFM1QtWWYzZjFiYUNNb3c?oc=5",
-            "source": "Bain & Company",
+            "title": "India\u2019s e-commerce map is expanding, but where does value lie? - SME Futures",
+            "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQajZOTmJBTC1wdlRhU000WTNvVnRfOFJOdDdVRXYxRHprckJiLU1PMGZabzR4aXo4WE5lVTRfZ0I1TEFuR1NzZXlvUmNtelg5bnRqLWduSS13aGcxUWRGcUZCbFloT0hoNzdBS3NPeFppT2NGYmtaRENTdV9LcDF1V3NPV0xRUWM5dG53?oc=5",
+            "source": "SME Futures",
             "category": "Retail"
         }
     ],
     "learning": {
         "brand": {
-            "topic": "De-Influencing",
-            "desc": "The trend where creators tell followers what *not* to buy. Brands must focus on product durability over hype."
+            "topic": "Sonic Branding",
+            "desc": "Netflix's 'Ta-dum' is worth millions. Brands are now trademarking 3-second audio cues for a screenless future."
         },
         "ecom": {
-            "topic": "Visual Search",
-            "desc": "Gen Z is searching with images (Google Lens), not text. SEO now requires high-res, labeled product photography."
+            "topic": "Agentic Commerce",
+            "desc": "AI bots are starting to negotiate and buy items on behalf of humans. Marketers must optimize for AI buyers."
         }
     },
     "quiz": {
-        "q": "What is 'Share of Voice' (SOV)?",
+        "q": "What does 'ROAS' stand for?",
         "options": [
-            "Brand visibility vs competitors",
-            "Total social shares",
-            "Volume of audio ads"
+            "Return on Ad Spend",
+            "Rate of Active Sales",
+            "Revenue on Asset Shares"
         ],
         "a": 0
     }
