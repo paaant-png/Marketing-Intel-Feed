@@ -1,13 +1,19 @@
 {
-    "date": "Wednesday, 09 December 2026",
+    "date": "Thursday, 10 December 2026",
     "story": {
-        "brand": "Dove",
-        "campaign": "Reverse Digital Distortion",
-        "story": "Dove actively campaigned against the 'Bold Glamour' AI filter on TikTok, urging users to turn their backs to the camera to protest synthetic beauty standards.",
-        "lesson": "Taking a stand against a platform trend can win immense loyalty.",
-        "seed": "dove8"
+        "brand": "Patagonia",
+        "campaign": "Don't Buy This Jacket",
+        "story": "On Black Friday, Patagonia ran a full-page ad telling people NOT to buy their products unless absolutely necessary, highlighting the environmental cost of consumerism.",
+        "lesson": "Anti-marketing is the ultimate form of brand authenticity.",
+        "seed": "patagonia9"
     },
     "news": [
+        {
+            "title": "Srinantu Sinha Roy joins SPNI as Manager \u2013 Marketing, Sports - Exchange4Media",
+            "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWEZIX25ybi1QamItSHBuNHhQbGlOZ00tU3lrQ1RQSzlVTHpodWF5Ym93U25wT3d6ajJDVVAzbmRWLU9SRVl4VVBGTUpmQmdBeVRVOENfYjFia2tEaGRoRk9UZGZ0ZXVIRW5xYlNmeS1nSXYxWWdWdW8tejNvSS00YlhWbjRVMkVnX3U3cVRrd2s5c09ONWRFWWJoc2RlYWtMVUFiSm9qajVwdHpFaTRoNS1YN3ZRbzBXbE13SUVB?oc=5",
+            "source": "Exchange4Media",
+            "category": "Strategy"
+        },
         {
             "title": "BC Web Wise partners with Brandigo to facilitate cross-border marketing between India and China - BMI",
             "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNalhRXzhTSFJBLUZ1MlZXMzBrTmR1X0VtUFpDRWJYT3U4TWlxSzRtblpHbmlaX3pzS0d1ZDJlOVFESmxZUXZ2YWpVcjJMT0lyam5fNEpSTGo3eWEtSmhSbDVGVkJWSDRTcHNxZVVwYXFVdUlucWZiWTVwQUNiT0kyLVAxeE1uU1NsVDR6aGJJSGRoejdJTjFDaXhZZ01WWHR6UGtlTVU4QjVjWFJjcXZfbVVHVTNrbU94LTRxYlVsNHF1eE01WUItV3dtMlAxVW5CNjZCSW5Fa0ZMTDFvNjhqSlg3S2l0ZUpZN2VUNG40QXhQUdIB8gFBVV95cUxNalhRXzhTSFJBLUZ1MlZXMzBrTmR1X0VtUFpDRWJYT3U4TWlxSzRtblpHbmlaX3pzS0d1ZDJlOVFESmxZUXZ2YWpVcjJMT0lyam5fNEpSTGo3eWEtSmhSbDVGVkJWSDRTcHNxZVVwYXFVdUlucWZiWTVwQUNiT0kyLVAxeE1uU1NsVDR6aGJJSGRoejdJTjFDaXhZZ01WWHR6UGtlTVU4QjVjWFJjcXZfbVVHVTNrbU94LTRxYlVsNHF1eE01WUItV3dtMlAxVW5CNjZCSW5Fa0ZMTDFvNjhqSlg3S2l0ZUpZN2VUNG40QXhQUQ?oc=5",
@@ -15,40 +21,58 @@
             "category": "Strategy"
         },
         {
-            "title": "Why PhysicsWallah has bet nearly 50% of South mktg budget on influencers & performance marketing? - Exchange4Media",
-            "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPU3FqYmFtYTJZdHkybjBQNjA1TGQzUjdUbFItcEdaZWJNYlZub0VyVDg5VWp1dGR5Nm9GMlpxb25CR212UUFGTG9rdzV2VVNtUldsbU5iWlQ5OWtzRWtmTDYyUVBtQzBkbWN2ZzJUeEtFSGpCOE1ZeDdyNUVvTFpkQWRFYWRHUHZ4aVZXbWxJTlhDbVE5QjFIbnJScC1aMlpxelRLVmRKdWUwZDIzVEFIUDMxVm5uaU91SVh1bjdlSHF2eVRMRC1ieEt5VGktOWREYWE2ei03b051b1dv?oc=5",
-            "source": "Exchange4Media",
-            "category": "Strategy"
-        },
-        {
-            "title": "RCPL Broadens Brylcreem's Presence in India's Men's Grooming Market - Indian Retailer",
-            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPb2tiYkZ4SGdrVnFhaXRMT1drNlhXSko0aC05WHZWT1c0eXUxZnVsd3ZDSWkweVphWHJVeGxGMWhpLXV2alo5OFdZLW10bEJYeTBvTU9YLUtENWN5M2tmNkdSMW9sRkNRaHlpRUZsV2hEVzhBaVVGS0RJVlVhY3RsbU1HazJrUmNiZ0pTaDc0eVVoTkpfV2xNRlZ4N3pTQQ?oc=5",
+            "title": "Apple Appoints Gunjit Jain as Head of Marketing for India - Indian Retailer",
+            "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNTdNeHo2Xy11QnpiWldqUnIwR3ZlMGx1VUFMSVhHTlp3bEdaZUxZM1A5RG5mYWlvcWkzMzhqcVlTNXplNHJnV1h5Vi1reEdCWHh0bXZ1Xy0xcTdLdmdvaDdOcEVDZFVIQUNGSmJyaEJmemUwRzNtbkZUZG9TeHJieEY2UTJKZ3E3c1ln?oc=5",
             "source": "Indian Retailer",
             "category": "Strategy"
         },
         {
-            "title": "India to drive 25% of Oriflame's global revenue by 2030; Matthias Metternich takes digital and marketing role - Storyboard18",
-            "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSzZ5WURIcUpxQUlwY0I0cVBEc0Z3amM5TkV4OU1MT1U3d19zbnk5R0xxVGFLRnhzV0Zuby0xRUdFT0xsNlJ3M1Rsbkl2X1ViT3ZUSkhtcVU0WXoyb1l3VU54SzRrcmFBWmt3Zl9zeFFQLXpvSGU0c2cySjZJU21yblJmUVRkTUdSZjdoRHFWc1RyOGFZVTFHSm9ESVNINnVDbzZ3d3lMejI4dE9ERVl0Z0xFelVTOU1CSHI2aVVlRUlWUHFY0gHKAUFVX3lxTE0xdXhubktNZnhZbk00enJzOUNyVURkUnZLSnlqVUd6ZjV4UlJDRXpIOHNiRW5scEdmN21TMjY1SWFTbVJOUXNVM2hMWFl4ZWt0djh3VnlTcDVwX3M5cUc1MkpacV9ORWVBSlptc1hxbGFiTi00ZnFKSGs3UWJuT1dUcUVXaTNZM0JzcXpZS0dxNG1Gc2tERmY2YkRTTjF0ODFRQ1k1cl9qZGxaMVlacVMtMzFDVzM2SWxCUWJBdVlyclhYS09uNGJJR1E?oc=5",
-            "source": "Storyboard18",
+            "title": "Tanmay Swarup Named Director \u2013 New Business (India) at Moloco - https://hrtoday.in/",
+            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOb0xfVVVQaU9ZNnVrVU9OczkyOXBhWmFWdnNhSzh1VUJEc3JBY2d4cXlRS25VOWZ0SlNoRnBMMlk4RjZaRkRkbndHSUduY1gyRWdaQ3Z1Vlc5dmdvWHAzZVg5TkhOZnlRNWJGY3E2bmdvTWVzNkpOVnhHZkxTRlFtcHVsdw?oc=5",
+            "source": "https://hrtoday.in/",
             "category": "Strategy"
+        },
+        {
+            "title": "Small Carts, Big Business: How India Shopped This Diwali - Open Magazine",
+            "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSURQNm9HTDk2cGRRaE5fNkZaT2NnclZ2NDVxS3pXc2lmTDd0aHNyNUhsbVRXQVEtS3lWTllZcVVJRVJPWDV6WW5sdXFyVkZHX202ajYxQnluY1hnSThtVnpDWUdVSVYzZnhERC1wS1VJZGhXbnBQRmhtdFJZOGs2aF9XbkpqYVctUTdELUpVT0xHbkFSV1E?oc=5",
+            "source": "Open Magazine",
+            "category": "Retail"
+        },
+        {
+            "title": "The Festive Commerce Playbook: 12 Trends Driving E\u2011commerce Growth in India - NIQ",
+            "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTlAxX0Q1dVU0Y2VHSHZfSThWZWg0bmtnTnFMbkYtVmd1aWs1ZGZDSHJyNEpNVF91RmlSZmcwaUhUZXhwbFdFenJScDdTX1ZNaFZEVS1QVGgtaWNkeXpEeEhNdnItSjhXU09QSzQyZnAxVkJGQnlOUG9uRzVtTWpJSTVTV3lsdUxYbjM0MXpKY1Vqb09NX3BtUUVmVmRyNXYyOUhUZ3U5LV92ZjYxcFRmaWdvUllyNE1ZWmZSTUtYaU1JMEpZeGc0?oc=5",
+            "source": "NIQ",
+            "category": "Retail"
+        },
+        {
+            "title": "India's e-commerce map gets bigger: 43% of BFCM orders come from beyond top 50 districts - The Economic Times",
+            "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOUTJqb29URV9zWERHanVGWlh6d1c0UExzbmFNV0lTM0NpOUlKWF9Ba0hsRWJpY2NUWFBIVFlzTFhPRWtGMnhPSHRXQnpNMDRhWkJ0S2ZIcmxnelAxeDRUNFQ1eHJkRm4zNHdBMy1Qa3BFQWV4M3FDUGd3WlpiRTBvU3VSV2NJM2tmNEJwTl8wMHhFTVVNQmg2dUV1bVRZRlRBTDdmVWhES3J3UUhLMm0zZmZVa2I5M2czX194R0MxVGhLN19fYlNDOUxtOEpwaUZ0enlMMlpKN2JocFd4LTdRc01ZMkVhYVc5MEhlSEhRVUNlalppWGg40gH8AUFVX3lxTE1wbnI2MmpQVGFZUWQyaGtoaVhsTWwwZWJScko2NlRfYjV1VGdRUkhLTm9La1R5MFRYblhUVVVYMmVEdXBXNTF0TTMyMkJWSnlGWjhrZjlhLVFwWDRqOEliQXVISGgtd3ktUUVUdUpmekhkMmpmc1NXTFd6ZkxLeHNVYjE2WXB5RHNZS0gzSVFQdEptR2cydGNUcnFlVlN6S3lLc3VsandOa3dSWE93R2taS1k2ZGViVnVKLXl4RWlSVURnZ1BYend3U2E4RFdtMnh0NUg4MFhJRHhxQjRPSFlDNmNzTjEzT0NNYnZ1THBqd3Y0R1E1bExNUjI0Qg?oc=5",
+            "source": "The Economic Times",
+            "category": "Retail"
+        },
+        {
+            "title": "India\u2019s e-commerce map is expanding, but where does value lie? - SME Futures",
+            "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQajZOTmJBTC1wdlRhU000WTNvVnRfOFJOdDdVRXYxRHprckJiLU1PMGZabzR4aXo4WE5lVTRfZ0I1TEFuR1NzZXlvUmNtelg5bnRqLWduSS13aGcxUWRGcUZCbFloT0hoNzdBS3NPeFppT2NGYmtaRENTdV9LcDF1V3NPV0xRUWM5dG53?oc=5",
+            "source": "SME Futures",
+            "category": "Retail"
         }
     ],
     "learning": {
         "brand": {
-            "topic": "Sonic Branding",
-            "desc": "Netflix's 'Ta-dum' is worth millions. Brands are now trademarking 3-second audio cues for a screenless future."
+            "topic": "Zero-Party Data",
+            "desc": "Data a customer intentionally shares with a brand (e.g., via a quiz) is replacing cookies as the gold standard of targeting."
         },
         "ecom": {
-            "topic": "Agentic Commerce",
-            "desc": "AI bots are starting to negotiate and buy items on behalf of humans. Marketers must optimize for AI buyers."
+            "topic": "Returnless Refunds",
+            "desc": "Amazon/Walmart now refund cheap items without asking for a return to save shipping costs. A logic shift for logistics."
         }
     },
     "quiz": {
-        "q": "What does 'ROAS' stand for?",
+        "q": "What is a 'Dark Post'?",
         "options": [
-            "Return on Ad Spend",
-            "Rate of Active Sales",
-            "Revenue on Asset Shares"
+            "Unpublished targeted social ad",
+            "Negative brand review",
+            "Night-mode content"
         ],
         "a": 0
     }
