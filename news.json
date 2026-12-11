@@ -1,19 +1,13 @@
 {
-    "date": "Thursday, 10 December 2026",
+    "date": "Friday, 11 December 2026",
     "story": {
-        "brand": "Patagonia",
-        "campaign": "Don't Buy This Jacket",
-        "story": "On Black Friday, Patagonia ran a full-page ad telling people NOT to buy their products unless absolutely necessary, highlighting the environmental cost of consumerism.",
-        "lesson": "Anti-marketing is the ultimate form of brand authenticity.",
-        "seed": "patagonia9"
+        "brand": "Burger King",
+        "campaign": "The Moldy Whopper",
+        "story": "To prove they removed artificial preservatives, Burger King launched an ad campaign showing their flagship burger rotting and covered in mold over 34 days.",
+        "lesson": "Ugly truths are more memorable than pretty lies.",
+        "seed": "bk10"
     },
     "news": [
-        {
-            "title": "Srinantu Sinha Roy joins SPNI as Manager \u2013 Marketing, Sports - Exchange4Media",
-            "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWEZIX25ybi1QamItSHBuNHhQbGlOZ00tU3lrQ1RQSzlVTHpodWF5Ym93U25wT3d6ajJDVVAzbmRWLU9SRVl4VVBGTUpmQmdBeVRVOENfYjFia2tEaGRoRk9UZGZ0ZXVIRW5xYlNmeS1nSXYxWWdWdW8tejNvSS00YlhWbjRVMkVnX3U3cVRrd2s5c09ONWRFWWJoc2RlYWtMVUFiSm9qajVwdHpFaTRoNS1YN3ZRbzBXbE13SUVB?oc=5",
-            "source": "Exchange4Media",
-            "category": "Strategy"
-        },
         {
             "title": "BC Web Wise partners with Brandigo to facilitate cross-border marketing between India and China - BMI",
             "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNalhRXzhTSFJBLUZ1MlZXMzBrTmR1X0VtUFpDRWJYT3U4TWlxSzRtblpHbmlaX3pzS0d1ZDJlOVFESmxZUXZ2YWpVcjJMT0lyam5fNEpSTGo3eWEtSmhSbDVGVkJWSDRTcHNxZVVwYXFVdUlucWZiWTVwQUNiT0kyLVAxeE1uU1NsVDR6aGJJSGRoejdJTjFDaXhZZ01WWHR6UGtlTVU4QjVjWFJjcXZfbVVHVTNrbU94LTRxYlVsNHF1eE01WUItV3dtMlAxVW5CNjZCSW5Fa0ZMTDFvNjhqSlg3S2l0ZUpZN2VUNG40QXhQUdIB8gFBVV95cUxNalhRXzhTSFJBLUZ1MlZXMzBrTmR1X0VtUFpDRWJYT3U4TWlxSzRtblpHbmlaX3pzS0d1ZDJlOVFESmxZUXZ2YWpVcjJMT0lyam5fNEpSTGo3eWEtSmhSbDVGVkJWSDRTcHNxZVVwYXFVdUlucWZiWTVwQUNiT0kyLVAxeE1uU1NsVDR6aGJJSGRoejdJTjFDaXhZZ01WWHR6UGtlTVU4QjVjWFJjcXZfbVVHVTNrbU94LTRxYlVsNHF1eE01WUItV3dtMlAxVW5CNjZCSW5Fa0ZMTDFvNjhqSlg3S2l0ZUpZN2VUNG40QXhQUQ?oc=5",
@@ -21,15 +15,21 @@
             "category": "Strategy"
         },
         {
-            "title": "Apple Appoints Gunjit Jain as Head of Marketing for India - Indian Retailer",
-            "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNTdNeHo2Xy11QnpiWldqUnIwR3ZlMGx1VUFMSVhHTlp3bEdaZUxZM1A5RG5mYWlvcWkzMzhqcVlTNXplNHJnV1h5Vi1reEdCWHh0bXZ1Xy0xcTdLdmdvaDdOcEVDZFVIQUNGSmJyaEJmemUwRzNtbkZUZG9TeHJieEY2UTJKZ3E3c1ln?oc=5",
-            "source": "Indian Retailer",
+            "title": "Ruchi Mann moves on from PwC India, joins Cyril Amarchand Mangaldas as CMO - ET BrandEquity",
+            "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZ1RrbFZLSzBSZDJyRUZhMkRibU9zQ0hYMmRzWFZ6MUJEZk1hR0JiVUZCMVd3NE9RaXp6VGxKd25FX1NzLW9TMmJ5amdPak0tQlFVRkRSa2IzT1RxMm9HTU9MWS1CRXMtdmoxOHNfc3J3TWxfcDFNY2tEdEVubUF2cWxhQTlra0FaNWFQSEgtaXp4SUk4QmI1LTN1ZzlQSUhlWlZpX0lyaWxYWHJORGZpVk81QmN1WmlxX3YtSW5mU1hORDkyU0YtVDlfV1R0Rk9rckw0SUhuTTRWbVpGOWhoREtKX1MyREFnQjU40gHwAUFVX3lxTE5YT1p6RG9QQndpTEFmbjVoZy1XUXBzY0diRWE3bHFWWmpUZ1lyNEF5bzFXU1p2d3I4SE1vTzNaOTlsZXFvZm5GU1A0V1ZMazI0ZVhCZkREWk1ZbEdOeGNjSXJVZlFPRFViZE9obF9kaXdFUjFnOGcxcldVYmlPazJDU3I2UFIyb09lTlB5V2RDajQtbUNKdzVkMkoxZWlHbXJyZlRWMkZtVThkWHpneUFNRktCN2pHSmlMRWVGclBJWjNLZnVLa2Ywb0YzNm1fTFFMa0p2dlJqSEZuaFE2MFhuS0JOcXVkS3lpR0NtLWtDNA?oc=5",
+            "source": "ET BrandEquity",
             "category": "Strategy"
         },
         {
-            "title": "Tanmay Swarup Named Director \u2013 New Business (India) at Moloco - https://hrtoday.in/",
-            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOb0xfVVVQaU9ZNnVrVU9OczkyOXBhWmFWdnNhSzh1VUJEc3JBY2d4cXlRS25VOWZ0SlNoRnBMMlk4RjZaRkRkbndHSUduY1gyRWdaQ3Z1Vlc5dmdvWHAzZVg5TkhOZnlRNWJGY3E2bmdvTWVzNkpOVnhHZkxTRlFtcHVsdw?oc=5",
-            "source": "https://hrtoday.in/",
+            "title": "India to drive 25% of Oriflame's global revenue by 2030; Matthias Metternich takes digital and marketing role - Storyboard18",
+            "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSzZ5WURIcUpxQUlwY0I0cVBEc0Z3amM5TkV4OU1MT1U3d19zbnk5R0xxVGFLRnhzV0Zuby0xRUdFT0xsNlJ3M1Rsbkl2X1ViT3ZUSkhtcVU0WXoyb1l3VU54SzRrcmFBWmt3Zl9zeFFQLXpvSGU0c2cySjZJU21yblJmUVRkTUdSZjdoRHFWc1RyOGFZVTFHSm9ESVNINnVDbzZ3d3lMejI4dE9ERVl0Z0xFelVTOU1CSHI2aVVlRUlWUHFY0gHKAUFVX3lxTE0xdXhubktNZnhZbk00enJzOUNyVURkUnZLSnlqVUd6ZjV4UlJDRXpIOHNiRW5scEdmN21TMjY1SWFTbVJOUXNVM2hMWFl4ZWt0djh3VnlTcDVwX3M5cUc1MkpacV9ORWVBSlptc1hxbGFiTi00ZnFKSGs3UWJuT1dUcUVXaTNZM0JzcXpZS0dxNG1Gc2tERmY2YkRTTjF0ODFRQ1k1cl9qZGxaMVlacVMtMzFDVzM2SWxCUWJBdVlyclhYS09uNGJJR1E?oc=5",
+            "source": "Storyboard18",
+            "category": "Strategy"
+        },
+        {
+            "title": "Srinantu Sinha Roy joins SPNI as Manager \u2013 Marketing, Sports - Exchange4Media",
+            "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWEZIX25ybi1QamItSHBuNHhQbGlOZ00tU3lrQ1RQSzlVTHpodWF5Ym93U25wT3d6ajJDVVAzbmRWLU9SRVl4VVBGTUpmQmdBeVRVOENfYjFia2tEaGRoRk9UZGZ0ZXVIRW5xYlNmeS1nSXYxWWdWdW8tejNvSS00YlhWbjRVMkVnX3U3cVRrd2s5c09ONWRFWWJoc2RlYWtMVUFiSm9qajVwdHpFaTRoNS1YN3ZRbzBXbE13SUVB?oc=5",
+            "source": "Exchange4Media",
             "category": "Strategy"
         },
         {
@@ -45,9 +45,9 @@
             "category": "Retail"
         },
         {
-            "title": "India's e-commerce map gets bigger: 43% of BFCM orders come from beyond top 50 districts - The Economic Times",
-            "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOUTJqb29URV9zWERHanVGWlh6d1c0UExzbmFNV0lTM0NpOUlKWF9Ba0hsRWJpY2NUWFBIVFlzTFhPRWtGMnhPSHRXQnpNMDRhWkJ0S2ZIcmxnelAxeDRUNFQ1eHJkRm4zNHdBMy1Qa3BFQWV4M3FDUGd3WlpiRTBvU3VSV2NJM2tmNEJwTl8wMHhFTVVNQmg2dUV1bVRZRlRBTDdmVWhES3J3UUhLMm0zZmZVa2I5M2czX194R0MxVGhLN19fYlNDOUxtOEpwaUZ0enlMMlpKN2JocFd4LTdRc01ZMkVhYVc5MEhlSEhRVUNlalppWGg40gH8AUFVX3lxTE1wbnI2MmpQVGFZUWQyaGtoaVhsTWwwZWJScko2NlRfYjV1VGdRUkhLTm9La1R5MFRYblhUVVVYMmVEdXBXNTF0TTMyMkJWSnlGWjhrZjlhLVFwWDRqOEliQXVISGgtd3ktUUVUdUpmekhkMmpmc1NXTFd6ZkxLeHNVYjE2WXB5RHNZS0gzSVFQdEptR2cydGNUcnFlVlN6S3lLc3VsandOa3dSWE93R2taS1k2ZGViVnVKLXl4RWlSVURnZ1BYend3U2E4RFdtMnh0NUg4MFhJRHhxQjRPSFlDNmNzTjEzT0NNYnZ1THBqd3Y0R1E1bExNUjI0Qg?oc=5",
-            "source": "The Economic Times",
+            "title": "10 Ecommerce trends shaping online shopping in 2026 - Salesforce",
+            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB0NEVuNVByM2d6MzVLdG5BUEhsZS11VGJGSEgwaXZteG5DU1RoV1BoUzBubGI1d0lWVlVwWUtoVXlERFFSUWZCNTJWLWRLaVA5Wkx2M3hrUFh4WE5mNnJlWnp3?oc=5",
+            "source": "Salesforce",
             "category": "Retail"
         },
         {
@@ -59,20 +59,20 @@
     ],
     "learning": {
         "brand": {
-            "topic": "Zero-Party Data",
-            "desc": "Data a customer intentionally shares with a brand (e.g., via a quiz) is replacing cookies as the gold standard of targeting."
+            "topic": "De-Influencing",
+            "desc": "The trend where creators tell followers what *not* to buy. Brands must focus on product durability over hype."
         },
         "ecom": {
-            "topic": "Returnless Refunds",
-            "desc": "Amazon/Walmart now refund cheap items without asking for a return to save shipping costs. A logic shift for logistics."
+            "topic": "Visual Search",
+            "desc": "Gen Z is searching with images (Google Lens), not text. SEO now requires high-res, labeled product photography."
         }
     },
     "quiz": {
-        "q": "What is a 'Dark Post'?",
+        "q": "What is 'Share of Voice' (SOV)?",
         "options": [
-            "Unpublished targeted social ad",
-            "Negative brand review",
-            "Night-mode content"
+            "Brand visibility vs competitors",
+            "Total social shares",
+            "Volume of audio ads"
         ],
         "a": 0
     }
