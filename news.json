@@ -1,35 +1,35 @@
 {
-    "date": "Sunday, 13 December 2026",
+    "date": "Monday, 14 December 2026",
     "story": {
-        "brand": "Airbnb",
-        "campaign": "Belong Anywhere",
-        "story": "Airbnb stopped marketing 'cheap places to stay' and started marketing 'living like a local'. They shifted the focus from the utility of the room to the identity of the traveler.",
-        "lesson": "Sell the transformation, not the transaction.",
-        "seed": "airbnb12"
+        "brand": "Zomato",
+        "campaign": "The 'Mood' Notification",
+        "story": "Instead of generic 'Hungry?' notifications, Zomato used AI to predict user mood based on weather and time. A rainy Tuesday automatically triggered 'Chai & Pakoda' prompts.",
+        "lesson": "Hyper-contextual triggers beat generic personalization.",
+        "seed": "zomato1"
     },
     "news": [
         {
-            "title": "Ruchi Mann moves on from PwC India, joins Cyril Amarchand Mangaldas as CMO - ET BrandEquity",
-            "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZ1RrbFZLSzBSZDJyRUZhMkRibU9zQ0hYMmRzWFZ6MUJEZk1hR0JiVUZCMVd3NE9RaXp6VGxKd25FX1NzLW9TMmJ5amdPak0tQlFVRkRSa2IzT1RxMm9HTU9MWS1CRXMtdmoxOHNfc3J3TWxfcDFNY2tEdEVubUF2cWxhQTlra0FaNWFQSEgtaXp4SUk4QmI1LTN1ZzlQSUhlWlZpX0lyaWxYWHJORGZpVk81QmN1WmlxX3YtSW5mU1hORDkyU0YtVDlfV1R0Rk9rckw0SUhuTTRWbVpGOWhoREtKX1MyREFnQjU40gHwAUFVX3lxTE5YT1p6RG9QQndpTEFmbjVoZy1XUXBzY0diRWE3bHFWWmpUZ1lyNEF5bzFXU1p2d3I4SE1vTzNaOTlsZXFvZm5GU1A0V1ZMazI0ZVhCZkREWk1ZbEdOeGNjSXJVZlFPRFViZE9obF9kaXdFUjFnOGcxcldVYmlPazJDU3I2UFIyb09lTlB5V2RDajQtbUNKdzVkMkoxZWlHbXJyZlRWMkZtVThkWHpneUFNRktCN2pHSmlMRWVGclBJWjNLZnVLa2Ywb0YzNm1fTFFMa0p2dlJqSEZuaFE2MFhuS0JOcXVkS3lpR0NtLWtDNA?oc=5",
+            "title": "Thanigasalam Murugadass joins Sony Pictures Networks India as Marketing Lead for Sony Vizha and Sony LIV Tamil - MediaNews4U",
+            "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONDl6S1E4TjFjdk1zczJaY0JhSTZsYVRIeXo2VXUwLWVyOHJqSUF1NDRkd2tnMEh0UnNGTC1XS19jOWxydmxBQy1PTG9zM2RYcjZJaktZX1lwOExwQTc4ZExyeDJvdG5SN2EyclhYZWFTRTV1OXh1OGsxNnpzNkY1aEhNNjVhc0RGa2lmaEp0RFFVUktHYVFWa0dhTU1vMzRRbzJRWHJBcW42R0pUWW1zWS15cC1EU0tZWHliOHplVHN3cFdjRlZPcllVd3VmaWhmWkNVWjN3?oc=5",
+            "source": "MediaNews4U",
+            "category": "Strategy"
+        },
+        {
+            "title": "Marketing Campaign ROI: How Much Should Brands Spend to Win Customers in South India? - ET BrandEquity",
+            "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNS0VSRFdISjRTY1doVk5iMy1FSWI2ekt6cEs4TEhvTXpUeTdPUE9UUFpZcHdxVXNQVGFsdV9kbEQ5cmhHWG1SRTJOclhIUjJsempoemFvYVVrc0YwWDRKUFo2d3VsT0RFSGNQb3REemk5dTd1QzVTZHQ5cHJRdS0weWZOc1p5MHFZcFRmVVJrdGxtWFFKV2JTSlRaOU1SRG5KT3h0VlVGUHZIYjBfd3lDVER2SlhOMVNEckJUSHIxQmxQZXNlU1dvVnZxSnJQM1Zzc1pQT2JGWFNBTENKSEZDNkVkaVJNYlBrSHV4eNIB8gFBVV95cUxQb28wSWxLQlZxYzYyX3k5T2ZJU0w1WENmb1hzbVhfTnhXSjAxUE5PQjVqUjRtdUhDaFctaHRGb25SN0tJMC1RdHZzNnN6SnNha3hEZ0d2SVUwQXZXSlI3RWxGb3F2ejFZS3ZXaDlQeWxZZVRYSVNmLWhsYXdwR21SaGF5OENrQkZPYUY2UzR5QlZya1lYMlNVYV9sNzZXSjdIVW9pYmFKWHZMT1RvY0tDQWtRMnczc09XNC1NZzhmOXpLUU1MOFp2NDZQVEpxZmNWbUx5ZUdFdm04bDRFVk5fZWsyUnRjMjhxaDBFNWN6V3pOdw?oc=5",
             "source": "ET BrandEquity",
             "category": "Strategy"
         },
         {
-            "title": "Wipro Expands Designit Into AI-Powered Marketing Services - Analytics India Magazine",
-            "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdGFVdmt2MktVNlhYLWlRUU15M20tbTdkWFo2VG5PdFhHUmhhUldUeTJOX3F1TUFpMVc1cWRmeVVhNndXMGltbVJ3TUU3dmh6T1lNWXZ4ampheXFsaE1za1dQNU44bUV5SHZWOWRSRktoV3NQN2FSQjNqZy1HLUh5alpWMUNVTjkyZ1J4TS1BNS10azM1QnBMb2I2OA?oc=5",
-            "source": "Analytics India Magazine",
+            "title": "aha appoints Megha Soni to lead marketing strategy - Campaign India",
+            "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdjk1WUdvdTFKQkp4MzVQX05sNkdwNUNib0RUNlBHUE45dmw3Sy1CV1NYc25LalItSTJvX3RZRWt1UmVhano1NUpDc2JhZXdDd1FtWmlNelJmRFZIT0ExMlcxUFoxMUtJRlNvRjl0d2J1NEdtUVE4V0Q1YlhJMi1nNzl6VXFOdGExY1Fkdkl3VWFKX0ZRTE4zSTV0eDlYN0M0MlJHSWd4dl94LUt2NUVoYWtXODI?oc=5",
+            "source": "Campaign India",
             "category": "Strategy"
         },
         {
-            "title": "Gunjit Jain joins Apple as Head of Marketing, India - Exchange4Media",
-            "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdzV1UmIzOGZ6U1R3cWtoVml2dHVfS2xHZmRFWC1EdjVRVmlFUllKQWxETTJRMzQwZTRJc3hPejVVNllqRDMtamdOMUtvdllJS1U1LXBqNmUwVVhTNlJ6bkRmRkJmb2RTSFpESkFpU2trWmRpbFB4SHlzYUdJMzdKbkRvTVk0WEdwalRCRk9FSUFJVXczVXRwYi1CY3A0WThOSl9QQUJjZ0ZDbXd2MEFfNzlUUzU?oc=5",
-            "source": "Exchange4Media",
-            "category": "Strategy"
-        },
-        {
-            "title": "What Is CPG Marketing? Strategies To Boost Sales in 2026 - Shopify",
-            "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB4OFhDOUtCRFlZZWt4NjRXVFRDczhkRE5keHN1Z1FhcVp2YktacVI4YTdoUkpJaTFwamdaY0ZLVGZ1bnpieWRVOXNUSG16UENnTXBkeElwNFQ?oc=5",
-            "source": "Shopify",
+            "title": "The Marketing Strategy Behind India's Quick Commerce Revolution - MarkHub24",
+            "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPT1JIWGRoaEMzblRySS10WEhwS2NlWFVESXlhZ3lLWnNHQTZVMkF4ekNxelVLNFEtMmZFQ21UYVpZaWZaSXVnMlpSY2M4a3hGcW8wQ3ZuUjM5ckhyek9UOHFHMWluT3dqWHFPNC1jVVIzZ1BRdG40XzB3a3FmTHEzODFNcHluaG1QNTZuVTRiR21uTzVmem13TXhB?oc=5",
+            "source": "MarkHub24",
             "category": "Strategy"
         },
         {
@@ -59,20 +59,20 @@
     ],
     "learning": {
         "brand": {
-            "topic": "Zero-Party Data",
-            "desc": "Data a customer intentionally shares with a brand (e.g., via a quiz) is replacing cookies as the gold standard of targeting."
+            "topic": "De-Influencing",
+            "desc": "The trend where creators tell followers what *not* to buy. Brands must focus on product durability over hype."
         },
         "ecom": {
-            "topic": "Returnless Refunds",
-            "desc": "Amazon/Walmart now refund cheap items without asking for a return to save shipping costs. A logic shift for logistics."
+            "topic": "Visual Search",
+            "desc": "Gen Z is searching with images (Google Lens), not text. SEO now requires high-res, labeled product photography."
         }
     },
     "quiz": {
-        "q": "What is a 'Dark Post'?",
+        "q": "What is 'Share of Voice' (SOV)?",
         "options": [
-            "Unpublished targeted social ad",
-            "Negative brand review",
-            "Night-mode content"
+            "Brand visibility vs competitors",
+            "Total social shares",
+            "Volume of audio ads"
         ],
         "a": 0
     }
