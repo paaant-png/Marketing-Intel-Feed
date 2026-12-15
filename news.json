@@ -1,13 +1,31 @@
 {
-    "date": "Monday, 14 December 2026",
+    "date": "Tuesday, 15 December 2026",
     "story": {
-        "brand": "Zomato",
-        "campaign": "The 'Mood' Notification",
-        "story": "Instead of generic 'Hungry?' notifications, Zomato used AI to predict user mood based on weather and time. A rainy Tuesday automatically triggered 'Chai & Pakoda' prompts.",
-        "lesson": "Hyper-contextual triggers beat generic personalization.",
-        "seed": "zomato1"
+        "brand": "Cred",
+        "campaign": "Indiranagar Ka Gunda",
+        "story": "Cred purposefully used 'anti-casting'\u2014putting a historically calm celebrity (Rahul Dravid) in an angry, chaotic role. This contrast created instant, viral meme material.",
+        "lesson": "Disruption happens when you break an established archetype.",
+        "seed": "cred2"
     },
     "news": [
+        {
+            "title": "T Murugadass joins SPNI as Marketing Lead - Exchange4Media",
+            "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWkc5WlBEX3UxdXFkcTVOY01nRm4zajQ2UDlMbjl0NW04c0ZNRDVNa2tmMFV4QTNQWDU5QUtUd0pFOFU3RzA4enFRd2ZJdXI4U1YzVGhqNzlDckVuaUUwcWZQUXhycGdrS0FrNXlBTkJDeGdZajhkNVlsNzFPbEUtVGhtV3otRGZacFF0cXdzSE0tVnJHbFB2SVZPdldjenk2QldEMEJFTzU?oc=5",
+            "source": "Exchange4Media",
+            "category": "Strategy"
+        },
+        {
+            "title": "India Brand Summit brings together 100+ marketers to shape the future of brand building - ANI News",
+            "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYWplQzJJRlkwQ3JmUm1Rb0VNUmFGc0ZrekZTYXhwV3Z6N3Foel9mUUw3UWlmUk1hY2VTbEtUQk1TN20yT0puUkdWRnhGaEZVbnpNSUV0T0FzaGhULTM4cEZaTTJBSldkdFBxRVZGSEFSa3VHNXZ6NlZlX2RGcEZBU0k4a05GNXo3ZGhkZ1g1ZDc5R19jd1BialFlVWlCcWdtcEg3alExemEyT1Q3UkMwTFJBV2hIYW1oZFg4UFBPS2x5bjZkNHN0QU1HMWhvY2NrTmhTZw?oc=5",
+            "source": "ANI News",
+            "category": "Strategy"
+        },
+        {
+            "title": "InterContinental Chennai Appoints New Marketing Director - https://safariindia.com/",
+            "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9DTF96WXY1cG8tTy1OaFBfZTVEaTVsakFmZnFoY3FZVFBrQk1nQ3JIQklHM3lnNUlVYzZraVZoWURCUjhfTWotMGdyNTdQMmJxU2pHVlEwdzNTNDVGYm5maFpZSmpYX2ZNZ19zTHd4Vi1FRWJtNERBMzRob0Y?oc=5",
+            "source": "https://safariindia.com/",
+            "category": "Strategy"
+        },
         {
             "title": "Thanigasalam Murugadass joins Sony Pictures Networks India as Marketing Lead for Sony Vizha and Sony LIV Tamil - MediaNews4U",
             "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONDl6S1E4TjFjdk1zczJaY0JhSTZsYVRIeXo2VXUwLWVyOHJqSUF1NDRkd2tnMEh0UnNGTC1XS19jOWxydmxBQy1PTG9zM2RYcjZJaktZX1lwOExwQTc4ZExyeDJvdG5SN2EyclhYZWFTRTV1OXh1OGsxNnpzNkY1aEhNNjVhc0RGa2lmaEp0RFFVUktHYVFWa0dhTU1vMzRRbzJRWHJBcW42R0pUWW1zWS15cC1EU0tZWHliOHplVHN3cFdjRlZPcllVd3VmaWhmWkNVWjN3?oc=5",
@@ -15,27 +33,15 @@
             "category": "Strategy"
         },
         {
-            "title": "Marketing Campaign ROI: How Much Should Brands Spend to Win Customers in South India? - ET BrandEquity",
-            "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNS0VSRFdISjRTY1doVk5iMy1FSWI2ekt6cEs4TEhvTXpUeTdPUE9UUFpZcHdxVXNQVGFsdV9kbEQ5cmhHWG1SRTJOclhIUjJsempoemFvYVVrc0YwWDRKUFo2d3VsT0RFSGNQb3REemk5dTd1QzVTZHQ5cHJRdS0weWZOc1p5MHFZcFRmVVJrdGxtWFFKV2JTSlRaOU1SRG5KT3h0VlVGUHZIYjBfd3lDVER2SlhOMVNEckJUSHIxQmxQZXNlU1dvVnZxSnJQM1Zzc1pQT2JGWFNBTENKSEZDNkVkaVJNYlBrSHV4eNIB8gFBVV95cUxQb28wSWxLQlZxYzYyX3k5T2ZJU0w1WENmb1hzbVhfTnhXSjAxUE5PQjVqUjRtdUhDaFctaHRGb25SN0tJMC1RdHZzNnN6SnNha3hEZ0d2SVUwQXZXSlI3RWxGb3F2ejFZS3ZXaDlQeWxZZVRYSVNmLWhsYXdwR21SaGF5OENrQkZPYUY2UzR5QlZya1lYMlNVYV9sNzZXSjdIVW9pYmFKWHZMT1RvY0tDQWtRMnczc09XNC1NZzhmOXpLUU1MOFp2NDZQVEpxZmNWbUx5ZUdFdm04bDRFVk5fZWsyUnRjMjhxaDBFNWN6V3pOdw?oc=5",
-            "source": "ET BrandEquity",
-            "category": "Strategy"
-        },
-        {
-            "title": "aha appoints Megha Soni to lead marketing strategy - Campaign India",
-            "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdjk1WUdvdTFKQkp4MzVQX05sNkdwNUNib0RUNlBHUE45dmw3Sy1CV1NYc25LalItSTJvX3RZRWt1UmVhano1NUpDc2JhZXdDd1FtWmlNelJmRFZIT0ExMlcxUFoxMUtJRlNvRjl0d2J1NEdtUVE4V0Q1YlhJMi1nNzl6VXFOdGExY1Fkdkl3VWFKX0ZRTE4zSTV0eDlYN0M0MlJHSWd4dl94LUt2NUVoYWtXODI?oc=5",
-            "source": "Campaign India",
-            "category": "Strategy"
-        },
-        {
-            "title": "The Marketing Strategy Behind India's Quick Commerce Revolution - MarkHub24",
-            "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPT1JIWGRoaEMzblRySS10WEhwS2NlWFVESXlhZ3lLWnNHQTZVMkF4ekNxelVLNFEtMmZFQ21UYVpZaWZaSXVnMlpSY2M4a3hGcW8wQ3ZuUjM5ckhyek9UOHFHMWluT3dqWHFPNC1jVVIzZ1BRdG40XzB3a3FmTHEzODFNcHluaG1QNTZuVTRiR21uTzVmem13TXhB?oc=5",
-            "source": "MarkHub24",
-            "category": "Strategy"
-        },
-        {
             "title": "The Festive Commerce Playbook: 12 Trends Driving E\u2011commerce Growth in India - NIQ",
             "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTlAxX0Q1dVU0Y2VHSHZfSThWZWg0bmtnTnFMbkYtVmd1aWs1ZGZDSHJyNEpNVF91RmlSZmcwaUhUZXhwbFdFenJScDdTX1ZNaFZEVS1QVGgtaWNkeXpEeEhNdnItSjhXU09QSzQyZnAxVkJGQnlOUG9uRzVtTWpJSTVTV3lsdUxYbjM0MXpKY1Vqb09NX3BtUUVmVmRyNXYyOUhUZ3U5LV92ZjYxcFRmaWdvUllyNE1ZWmZSTUtYaU1JMEpZeGc0?oc=5",
             "source": "NIQ",
+            "category": "Retail"
+        },
+        {
+            "title": "How India Shops Online 2026 - Bain & Company",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1saVlLYy16V25zV0pGam0wU2ozVkZEUmRQVElScWszaTlqV3M0MjlKUEd3bjVEX2owd2VWcHdBQnhPWEViaGc4ZFJabnN5eGk4a3dydFBjRnZheVBFM1QtWWYzZjFiYUNNb3c?oc=5",
+            "source": "Bain & Company",
             "category": "Retail"
         },
         {
@@ -49,30 +55,24 @@
             "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB0NEVuNVByM2d6MzVLdG5BUEhsZS11VGJGSEgwaXZteG5DU1RoV1BoUzBubGI1d0lWVlVwWUtoVXlERFFSUWZCNTJWLWRLaVA5Wkx2M3hrUFh4WE5mNnJlWnp3?oc=5",
             "source": "Salesforce",
             "category": "Retail"
-        },
-        {
-            "title": "2026 Ecommerce Trends: How Brands Are Planning Ahead - Shopify",
-            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yenplWjdXb05tYVVqZnNDcE14emt5d09mampGcGdTQUpMamFMbkdZSlNkTDEzUUpWQjFfakJkUmtnSnNMVFh1Z0Q5X2U0WGxmNDROcE9ocDlOejFOSzYwZ1VtQk94WHAyaTREcA?oc=5",
-            "source": "Shopify",
-            "category": "Retail"
         }
     ],
     "learning": {
         "brand": {
-            "topic": "De-Influencing",
-            "desc": "The trend where creators tell followers what *not* to buy. Brands must focus on product durability over hype."
+            "topic": "Sonic Branding",
+            "desc": "Netflix's 'Ta-dum' is worth millions. Brands are now trademarking 3-second audio cues for a screenless future."
         },
         "ecom": {
-            "topic": "Visual Search",
-            "desc": "Gen Z is searching with images (Google Lens), not text. SEO now requires high-res, labeled product photography."
+            "topic": "Agentic Commerce",
+            "desc": "AI bots are starting to negotiate and buy items on behalf of humans. Marketers must optimize for AI buyers."
         }
     },
     "quiz": {
-        "q": "What is 'Share of Voice' (SOV)?",
+        "q": "What does 'ROAS' stand for?",
         "options": [
-            "Brand visibility vs competitors",
-            "Total social shares",
-            "Volume of audio ads"
+            "Return on Ad Spend",
+            "Rate of Active Sales",
+            "Revenue on Asset Shares"
         ],
         "a": 0
     }
