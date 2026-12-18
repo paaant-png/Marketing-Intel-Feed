@@ -1,11 +1,11 @@
 {
-    "date": "Thursday, 17 December 2026",
+    "date": "Friday, 18 December 2026",
     "story": {
-        "brand": "Spotify",
-        "campaign": "Wrapped: The 'Roast'",
-        "story": "Spotify didn't just show data; they assigned a 'Sound Town' and 'Vampire' persona. They playfully roasted users, gamifying data to make sharing a cultural status symbol.",
-        "lesson": "Data is boring. Data identity is viral.",
-        "seed": "spotify4"
+        "brand": "Liquid Death",
+        "campaign": "Murder Your Thirst",
+        "story": "They took the world's most boring product (water), put it in an aluminum tallboy can that looks like craft beer, and used heavy-metal marketing to make hydration cool.",
+        "lesson": "Packaging and attitude can differentiate a pure commodity.",
+        "seed": "liquid5"
     },
     "news": [
         {
@@ -15,21 +15,21 @@
             "category": "Strategy"
         },
         {
-            "title": "Prateek Grover Appointed Head of Marketing \u2013 India & SAARC at F5 - CXO Digitalpulse",
-            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVjF6bmNIVnhTczVlck9QT21FRFJaVk5rLXY4R2ZGU1RJdnd1c015NkVVMkE2Y3lVREdya0Y1bm55MEY4c0hDUW15SWNxR0JueUhORFYxSVlhWUlBdVRCMFpFSWh3MGZESG9VeHh5Y1pTeEVRcm11cVVNeVl1VlVZZmRQS05qMWhFM0pGdmpzZXJIX1Q4Mlh4Ug?oc=5",
-            "source": "CXO Digitalpulse",
-            "category": "Strategy"
-        },
-        {
-            "title": "Hyatt appoints ex-Visa CMO Sujatha V Kumar as Regional VP - Brand & Mktg for India & Southwest Asia - Exchange4Media",
-            "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxORWJrZXAtV0Zkb01FZ1JOeERENldJM3NqWC1nZ3Z5Y2JaS2hHSkhTdkZBY1dyeG9hNENIQzVJWTBsTW96UzY0czQyd0JjU3FuQ2Z5cnNfWFFGSzkxWjRUYzhleFc1VjRJMk1rYTBuNUk3WXZjcWZJY0xfb2lTQ3FiM2taNUFVNHdSaGtqT3M5Y0dwZXFXazNBT3F5aEszWjdPV3k4T1RJaHJ5allGYkZGSlZMbFhfa3V4SVhIWGwwUTlweHRxY2lVTEVaR0d3am5nWm5fX3dRZE1RTzJhRlRmYnVoUWw2bmx0dnVFZjZn?oc=5",
+            "title": "T Murugadass joins SPNI as Marketing Lead - Exchange4Media",
+            "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWkc5WlBEX3UxdXFkcTVOY01nRm4zajQ2UDlMbjl0NW04c0ZNRDVNa2tmMFV4QTNQWDU5QUtUd0pFOFU3RzA4enFRd2ZJdXI4U1YzVGhqNzlDckVuaUUwcWZQUXhycGdrS0FrNXlBTkJDeGdZajhkNVlsNzFPbEUtVGhtV3otRGZacFF0cXdzSE0tVnJHbFB2SVZPdldjenk2QldEMEJFTzU?oc=5",
             "source": "Exchange4Media",
             "category": "Strategy"
         },
         {
-            "title": "India Brand Summit brings together 100+ marketers to shape the future of brand building - ANI News",
-            "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYWplQzJJRlkwQ3JmUm1Rb0VNUmFGc0ZrekZTYXhwV3Z6N3Foel9mUUw3UWlmUk1hY2VTbEtUQk1TN20yT0puUkdWRnhGaEZVbnpNSUV0T0FzaGhULTM4cEZaTTJBSldkdFBxRVZGSEFSa3VHNXZ6NlZlX2RGcEZBU0k4a05GNXo3ZGhkZ1g1ZDc5R19jd1BialFlVWlCcWdtcEg3alExemEyT1Q3UkMwTFJBV2hIYW1oZFg4UFBPS2x5bjZkNHN0QU1HMWhvY2NrTmhTZw?oc=5",
-            "source": "ANI News",
+            "title": "Ebook Marketing Strategies: How To Promote Your Ebook - Shopify",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1oZjZJSUdCems1N2NFaTZCTFVzT01kX3VaWkNrdi0zbEV1U05qVnBCTzhzSV9PMXA2X2ZCT20yeFNpeUJ4N3FhOWFWOTZISS1ta21FZDZsV19yOUE?oc=5",
+            "source": "Shopify",
+            "category": "Strategy"
+        },
+        {
+            "title": "Pet Fed Founder Akshay Gupta On How India's Growing Pet Economy Is Reshaping Brand Marketing - BW Marketing World",
+            "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRy1BTU5rMzBXM1JtejZpVE56VFR2cE1JelIwYVRxOGNacWU5TnhldVBScDJ1Vl8tVm9hZU5LcTJ1TEk0QVdJdDdlUzZFYmszUmNxd296NENmZWNHYlE4SnNIdXhZZXFxeWM4OTVSZVhoa25RbmVBTDBpbW1mM0NoWUxkZF9JZnFtdm5aN2NBS1o2dURQZDlGdEVneFFyNVFsMWZ5dXgyNXF3TFVTamxQSFhpbHlZam8zR2kzTTRpcEJZTjhvWnpHTWJpcF9YeVl6c3M2MUszYw?oc=5",
+            "source": "BW Marketing World",
             "category": "Strategy"
         },
         {
@@ -59,20 +59,20 @@
     ],
     "learning": {
         "brand": {
-            "topic": "De-Influencing",
-            "desc": "The trend where creators tell followers what *not* to buy. Brands must focus on product durability over hype."
+            "topic": "Sonic Branding",
+            "desc": "Netflix's 'Ta-dum' is worth millions. Brands are now trademarking 3-second audio cues for a screenless future."
         },
         "ecom": {
-            "topic": "Visual Search",
-            "desc": "Gen Z is searching with images (Google Lens), not text. SEO now requires high-res, labeled product photography."
+            "topic": "Agentic Commerce",
+            "desc": "AI bots are starting to negotiate and buy items on behalf of humans. Marketers must optimize for AI buyers."
         }
     },
     "quiz": {
-        "q": "What is 'Share of Voice' (SOV)?",
+        "q": "What does 'ROAS' stand for?",
         "options": [
-            "Brand visibility vs competitors",
-            "Total social shares",
-            "Volume of audio ads"
+            "Return on Ad Spend",
+            "Rate of Active Sales",
+            "Revenue on Asset Shares"
         ],
         "a": 0
     }
