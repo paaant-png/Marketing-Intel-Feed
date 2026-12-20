@@ -1,19 +1,13 @@
 {
-    "date": "Saturday, 19 December 2026",
+    "date": "Sunday, 20 December 2026",
     "story": {
-        "brand": "Oatly",
-        "campaign": "The Meta-Billboard",
-        "story": "Oatly ran billboards saying 'We spent a lot of money on this billboard to tell you about oat milk.' It broke the fourth wall of advertising, treating the consumer like an insider.",
-        "lesson": "Self-referential transparency builds instant trust.",
-        "seed": "oatly6"
+        "brand": "Zepto",
+        "campaign": "The 10-Minute Claim",
+        "story": "Instead of vague promises like 'fast delivery', Zepto built their entire brand around a specific, measurable number (10 minutes) and backed it with a countdown timer.",
+        "lesson": "Specific promises always outperform generalized claims.",
+        "seed": "zepto7"
     },
     "news": [
-        {
-            "title": "Red Lab Identifies New Marketing Playbook For Live Experiences Through Fred Again.. India Tour - Everything Experiential",
-            "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdVoweWhmeGVnaDVzTkJJaWhZNkRIOHNNVWpBR0hybENFdkk0VzFuMk1oWW5BX3lyQVBvOVlNNlgxNGl0ZlFfWDYwQnkyOXAwT2NydnEyOUxCMnRxNFRIcWpMcjhKeXpVZUw3OWpXNHVrcmFpQWhHSkZVRnkxcUN4UWNEd3p1c1A4SUhmVEhKbV9xU01fSlhOejZxZmNiczJIS09TYXk2dGRvSVNjN1lrZ3ZDNm9ZZmpmTm55VXl6MG14NDAzWTc5Z2VTajk3UEkyNko4cm1jbDBYQQ?oc=5",
-            "source": "Everything Experiential",
-            "category": "Strategy"
-        },
         {
             "title": "Roblox names Amazon\u2019s Naiel D\u2019Cunha Shenoy as India Marketing Head - BMI",
             "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQU1zYWNWVGpZa3VHcURCQ3QzMmY0T3hLWU5obTI1WG8yb1FZc0V3RzRHQVU3dmlTenpSMkRKbW5vM2tWdnZ3WHB1ZnJvcFN0YmRUNXd5QXZQeURvbDBENTI5YzZ0cXV5d2xhLXQtZy1EWkpiV00tc0pYQlhwTmwxRjE1M0pJanhoZWNPRldYRjdmV1pWY0VFMl9iZXVZWnRGT0oxaXZsSUZMVVJSUE0tVWdTejlCNFpONEZ0QzR1T2dLeHZHZFlaOdIByAFBVV95cUxPQU1zYWNWVGpZa3VHcURCQ3QzMmY0T3hLWU5obTI1WG8yb1FZc0V3RzRHQVU3dmlTenpSMkRKbW5vM2tWdnZ3WHB1ZnJvcFN0YmRUNXd5QXZQeURvbDBENTI5YzZ0cXV5d2xhLXQtZy1EWkpiV00tc0pYQlhwTmwxRjE1M0pJanhoZWNPRldYRjdmV1pWY0VFMl9iZXVZWnRGT0oxaXZsSUZMVVJSUE0tVWdTejlCNFpONEZ0QzR1T2dLeHZHZFlaOQ?oc=5",
@@ -27,21 +21,27 @@
             "category": "Strategy"
         },
         {
+            "title": "Naiel D\u2019Cunha Shenoy joins Roblox as Head of Marketing - India - Exchange4Media",
+            "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcUlTVExYZUJHb0dWRi13LXliTHJCMndqNFo0MGdWaTB2N3NuLUVuWi1xdGotb2hYQ3plQ3hqcXp5THRCaThMNFAxR0VTNDFUZzRxUGVSaE9VMHBHQThjVXZKdjNOaXpzalRmOVFLSVJ6UkI4MWlNVlVJSGhfNmdkaFZuWjgyRy1wVGNLRlVQMGJIVy1JaXFPdHI5bzN1UU5xM3lhVnFjRUFONHk2T2dyZHhNVkdxVmdveDZhQXItTEk?oc=5",
+            "source": "Exchange4Media",
+            "category": "Strategy"
+        },
+        {
             "title": "The Forces That Will Shape India's Advertising & Marketing Industry In 2027 - BW Marketing World",
             "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNb2tMYVJJdTRsblhUdGs3LS1lTTI5bEpiTWlRbVVjS0p0aUYwYXJkQ01tR0ZpamVZc2k1VUdBZlV1bzFHUUFieE1XTTcwYks4ZjVzNDZ6OF9OYnFnZVU0NmJ5b0NDNjVMTlpCT3YxRkZpNGxXRVpQOVNFbklmTjRaZWhrM0t0Y2VGYTQ1RnY2QTd5R2gyelU3b1JoU1JoSTVOUHZBNVNxU0hTT1ZNRXRtVjRYdm92UDdOQjktZWZn?oc=5",
             "source": "BW Marketing World",
             "category": "Strategy"
         },
         {
-            "title": "How India Shops Online 2026 - Bain & Company",
-            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1saVlLYy16V25zV0pGam0wU2ozVkZEUmRQVElScWszaTlqV3M0MjlKUEd3bjVEX2owd2VWcHdBQnhPWEViaGc4ZFJabnN5eGk4a3dydFBjRnZheVBFM1QtWWYzZjFiYUNNb3c?oc=5",
-            "source": "Bain & Company",
-            "category": "Retail"
-        },
-        {
             "title": "The Festive Commerce Playbook: 12 Trends Driving E\u2011commerce Growth in India - NIQ",
             "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTlAxX0Q1dVU0Y2VHSHZfSThWZWg0bmtnTnFMbkYtVmd1aWs1ZGZDSHJyNEpNVF91RmlSZmcwaUhUZXhwbFdFenJScDdTX1ZNaFZEVS1QVGgtaWNkeXpEeEhNdnItSjhXU09QSzQyZnAxVkJGQnlOUG9uRzVtTWpJSTVTV3lsdUxYbjM0MXpKY1Vqb09NX3BtUUVmVmRyNXYyOUhUZ3U5LV92ZjYxcFRmaWdvUllyNE1ZWmZSTUtYaU1JMEpZeGc0?oc=5",
             "source": "NIQ",
+            "category": "Retail"
+        },
+        {
+            "title": "How India Shops Online 2026 - Bain & Company",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1saVlLYy16V25zV0pGam0wU2ozVkZEUmRQVElScWszaTlqV3M0MjlKUEd3bjVEX2owd2VWcHdBQnhPWEViaGc4ZFJabnN5eGk4a3dydFBjRnZheVBFM1QtWWYzZjFiYUNNb3c?oc=5",
+            "source": "Bain & Company",
             "category": "Retail"
         },
         {
@@ -59,20 +59,20 @@
     ],
     "learning": {
         "brand": {
-            "topic": "Zero-Party Data",
-            "desc": "Data a customer intentionally shares with a brand (e.g., via a quiz) is replacing cookies as the gold standard of targeting."
+            "topic": "De-Influencing",
+            "desc": "The trend where creators tell followers what *not* to buy. Brands must focus on product durability over hype."
         },
         "ecom": {
-            "topic": "Returnless Refunds",
-            "desc": "Amazon/Walmart now refund cheap items without asking for a return to save shipping costs. A logic shift for logistics."
+            "topic": "Visual Search",
+            "desc": "Gen Z is searching with images (Google Lens), not text. SEO now requires high-res, labeled product photography."
         }
     },
     "quiz": {
-        "q": "What is a 'Dark Post'?",
+        "q": "What is 'Share of Voice' (SOV)?",
         "options": [
-            "Unpublished targeted social ad",
-            "Negative brand review",
-            "Night-mode content"
+            "Brand visibility vs competitors",
+            "Total social shares",
+            "Volume of audio ads"
         ],
         "a": 0
     }
