@@ -1,29 +1,17 @@
 {
-    "date": "Sunday, 27 December 2026",
+    "date": "Monday, 28 December 2026",
     "story": {
-        "brand": "Cred",
-        "campaign": "Indiranagar Ka Gunda",
-        "story": "Cred purposefully used 'anti-casting'\u2014putting a historically calm celebrity (Rahul Dravid) in an angry, chaotic role. This contrast created instant, viral meme material.",
-        "lesson": "Disruption happens when you break an established archetype.",
-        "seed": "cred2"
+        "brand": "Nike",
+        "campaign": "Winning Isn't For Everyone",
+        "story": "In 2025, Nike moved away from 'inclusive' messaging back to 'exclusive' grit. They celebrated the ruthless obsession required to win, alienating some to deeply delight their core athletes.",
+        "lesson": "Polarizing messaging builds stronger tribes than neutral messaging.",
+        "seed": "nike3"
     },
     "news": [
         {
-            "title": "Priyanka Daryanani joins Esbee as General Manager - Marketing - Exchange4Media",
-            "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZU44eFowdGZDV1locm1FVXN0VGRqSm1lVkRQRExJTEJFWEFUVE9qbU1nZEZYUTB5Z0dVYmRkYndOTTlGYzlYbkNQYmh4MndPUnRKY1JDWDJiT193NmQxQWpVTlEzNVFOSG00T2hZN3VncTJreVQwSmROeFlCWFZaaE42RHV3b1g0eVFYRGhPY0dNbmpMUUxmWGNCZFQ3YV9EZVhmdXBxaDhERlg4UDhkaXhHU0F5a0N6WTNFakF2R3E?oc=5",
+            "title": "India's luxury paradox in 2026: As affluence expands, can brands preserve exclusivity? - Exchange4Media",
+            "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdU9UZWN3bFd0ako4ZVloRnJSaU9aWWNocTJ4RjhIVFgwbmJKOG04ME1mRGpiRlJSbFppUEpoSHVfSzhFZjRoSDcybHdTTUIwTmtiY19XeEs1UUZKb0xCSHBvVEtVNlFwRFlxbW1OaFlCOUtfbndXLXJVcWtfUHJ5RzlXSl9XQWVQekRuR3oxa2IyZy1ZWUYwTVFHLWFTRFZzNWdSWmV2bktrWEpOMEtlZ3Eyekhwdl9nSDVYdDZYNmxUanRKV0dyYWFJM01JUzZnSjNqV3F1cw?oc=5",
             "source": "Exchange4Media",
-            "category": "Strategy"
-        },
-        {
-            "title": "Beyond digital discovery, spirits brands turn to experiences to build consumer connect - Storyboard18",
-            "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRFBaLVlHSFhYZ1VrQ0VSaEpZUjNBazlKeTRhM3gzTlRWRkJGZ1Iza25lWE16dHA5RGlwU0RVaWxCR0ZrV0NTTFA4bDNvMy0wcDZOT3p1QjZWMVhNTUxZWVJfdnNBTXQtd21GWG82X3RUcC00djB4WGh6Y3NiM0NieXA4OXh0Ym5BMEdtN0o5N0hEUy1ZWTFmMDJza2xaSjlOcHJySVJtQjJ6NXBKTURHYnBCYnFzZzNNWndJSDFGX05pblM5UGdJ0gHMAUFVX3lxTE8tLVFhMWFxOFRTdGJSbnpwOWhmN0l2NGYzeG9Hei00b2pkTkl5VEY0UV9OLThmZk91NkJHQ2p1cE9NOW5ZY05iM3hVMkFfU3NEZjN3TENLbG1zbmdWQ3AzX056OEh6TjZuY0poVEdCNExhanl5S05zMHpWeTBabEdtMnZDb1preTJhSGlxSC1Nd3VqSmlxdVlCclNHVHA4MTlUdHEwbXRsSU9yY2hEV3ZJMXJUMm51TmEySXhBU0RjZlNNWkJQdFdmTTF1QQ?oc=5",
-            "source": "Storyboard18",
-            "category": "Strategy"
-        },
-        {
-            "title": "The New Agency Playbook: How India\u2019s Advertising Agencies Reinvented Themselves - BW Marketing World",
-            "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTjFZSU41T0h1MmhpMUlWYjdHNXlZSFR1bF9HTTZwd3o4aXVuWlRtLURmUFJfbE9nVWRzV096cFlob25ZZ0VxRGtKS3Rvb3E0ejhLdHZHalV2OFRfb3VWVm1fcWxqdkMxbzJmVC1sUGxUN2lWclhqakdVaFFjT0NUekhFVy01QTM1YWxhYm9Mc0xfdVpDN0dHX0x5ZlRrZHpZVzA3QU5ic2VaUHJER2p3akhKU0cxaGJ4NHUwMHJDYVdvaFA0?oc=5",
-            "source": "BW Marketing World",
             "category": "Strategy"
         },
         {
@@ -33,15 +21,27 @@
             "category": "Strategy"
         },
         {
-            "title": "Flipkart\u2019s 2026 trends show smaller cities outpacing metros in e-commerce - Indian Television Dot Com",
-            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOd1U0YkRpbldBc3Y2Qk9iNm1uN0lzZWRHWFNidVNVaGZYU0UyOWZ2UFZNNUk0d0hXR2Y2M3BhUDVGNm04ODJaV2lGLW51VTk4ZV85bHdQQ3BtZ3VoNnYzZy1WTHJ5Zl93aTI0RGdMLUtJZGYwSThTakRoRHNvNy13S3Q1TG1HYkVXSkFWcGdiTFREM1Fuc2x0SFdqTTV4aDkxUjJCSllZUE1YVGo1Wnc?oc=5",
-            "source": "Indian Television Dot Com",
-            "category": "Retail"
+            "title": "Farm to fork: Sustainability should be a practice, not a marketing strategy - BusinessLine",
+            "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZk9lT1dYaXVKNUdHbU8xLURWT0xmclJqVTNNN3VXYnJnR2pyS1Q1aU1lUDQ2MnNub0RBUmtWSElwdG9rZ1M4VFVZVkZYRmdKMXpCWWNHSXFCVFNlSmRRVjUtajJDX2lIZG1xNkNtcWJ5Y095RENSTE5hYWpxSktpdUZ5cGpYSFNIUXFEX21jYUcza2RITnJaSXpZZkd0QVN5bExDdVN0b3dXQXdXa3A0UFdQQ3JJbGVlNW8tWWZ1TzF0aU5sOC1yNGdmaTlXYnVReDlBTXhUQlp0TTk5RDdzNTBRemVCR1HSAe4BQVVfeXFMTWR6ME5McFBheDRXN3BsaXZPbGs4OGQzR2M0ZGVZQ1NnYW5ldjNtenZlQVlnZ2pmMFRfSEVCQ1I4bVJaalhYT0FtYzZOVTBFbXVsUE8tVkQtdXRjbTdHT1pWblVvNnlmQV92N1BWSTYweHpfanQ4OGhPUVhhVWpPX2pMVVQ4MEtFcjUyUWRRZE90WHlueGd0SG53ZndXYjZsLVAzLWlLRFliTHJleFlyNlZubllucS1DaUE5VGJEWkliNXJ5bFZ6LUtDRVZmbEJNMEhqMEdicWpkNU5pTlNVNGZhWl8wcGNxdE5zdlh5dw?oc=5",
+            "source": "BusinessLine",
+            "category": "Strategy"
+        },
+        {
+            "title": "India office market 2030 - JLL",
+            "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1oTzliaGtRZG05dkZIRnd4WXdxdVFISUJhZUVYdERYU0FMb01kXzRYQk9pTjRLam42Y0wtcnVJbllMNnRoQUFhUGkyN3ljRlBKMzdxNU5pVFhLYXRjclVBSDVWNHY0dXhWMEZ1ektQWUtuZm9PUFBR?oc=5",
+            "source": "JLL",
+            "category": "Strategy"
         },
         {
             "title": "Flipkart #FlipTrends2026: Smaller Cities Drive E-commerce Growth as Gen Z Fuels New Consumption Trends - Indian Retailer",
             "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaWdsbFFnQVltSXZqc0Y0LWpCcnZSWTdQWmVuU24zSWxUdG1HRmp1elcxUmt1NmJaTWJ6M3ZpM0hfcUZ1V1RXZ0RqNWZHaWJsRUd2UFZXSUxCWlZvTDUtS2FFdnQxT3YtbUdJNmJPVXRaUXU1VlJDYTdnU3lHSnZoYlhLQy1RZmU3TUZ6N0FfazhSdmJUaUE1U1h3NWtzclM1RVNyeXo5SjJtUldCOEE?oc=5",
             "source": "Indian Retailer",
+            "category": "Retail"
+        },
+        {
+            "title": "Flipkart\u2019s 2026 trends show smaller cities outpacing metros in e-commerce - Indian Television Dot Com",
+            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOd1U0YkRpbldBc3Y2Qk9iNm1uN0lzZWRHWFNidVNVaGZYU0UyOWZ2UFZNNUk0d0hXR2Y2M3BhUDVGNm04ODJaV2lGLW51VTk4ZV85bHdQQ3BtZ3VoNnYzZy1WTHJ5Zl93aTI0RGdMLUtJZGYwSThTakRoRHNvNy13S3Q1TG1HYkVXSkFWcGdiTFREM1Fuc2x0SFdqTTV4aDkxUjJCSllZUE1YVGo1Wnc?oc=5",
+            "source": "Indian Television Dot Com",
             "category": "Retail"
         },
         {
@@ -59,20 +59,20 @@
     ],
     "learning": {
         "brand": {
-            "topic": "Sonic Branding",
-            "desc": "Netflix's 'Ta-dum' is worth millions. Brands are now trademarking 3-second audio cues for a screenless future."
+            "topic": "Zero-Party Data",
+            "desc": "Data a customer intentionally shares with a brand (e.g., via a quiz) is replacing cookies as the gold standard of targeting."
         },
         "ecom": {
-            "topic": "Agentic Commerce",
-            "desc": "AI bots are starting to negotiate and buy items on behalf of humans. Marketers must optimize for AI buyers."
+            "topic": "Returnless Refunds",
+            "desc": "Amazon/Walmart now refund cheap items without asking for a return to save shipping costs. A logic shift for logistics."
         }
     },
     "quiz": {
-        "q": "What does 'ROAS' stand for?",
+        "q": "What is a 'Dark Post'?",
         "options": [
-            "Return on Ad Spend",
-            "Rate of Active Sales",
-            "Revenue on Asset Shares"
+            "Unpublished targeted social ad",
+            "Negative brand review",
+            "Night-mode content"
         ],
         "a": 0
     }
