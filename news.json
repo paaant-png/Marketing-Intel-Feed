@@ -1,23 +1,23 @@
 {
-    "date": "Monday, 28 December 2026",
+    "date": "Tuesday, 29 December 2026",
     "story": {
-        "brand": "Nike",
-        "campaign": "Winning Isn't For Everyone",
-        "story": "In 2025, Nike moved away from 'inclusive' messaging back to 'exclusive' grit. They celebrated the ruthless obsession required to win, alienating some to deeply delight their core athletes.",
-        "lesson": "Polarizing messaging builds stronger tribes than neutral messaging.",
-        "seed": "nike3"
+        "brand": "Spotify",
+        "campaign": "Wrapped: The 'Roast'",
+        "story": "Spotify didn't just show data; they assigned a 'Sound Town' and 'Vampire' persona. They playfully roasted users, gamifying data to make sharing a cultural status symbol.",
+        "lesson": "Data is boring. Data identity is viral.",
+        "seed": "spotify4"
     },
     "news": [
+        {
+            "title": "Former Harman India digital marketing head Akhil Sethi takes on fractional CMO, growth advisor role - ET BrandEquity",
+            "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOMUFsWkxGNGFmZzFXUTJSSnlqZXFtSkt6eFc3dXgwQjNIb0hFbWprYi1vUXFIenUzeW5kY1ZNVWJMVVA0dEFiMUZBTGpnOWFQUEYtZFdNNGY0bXVNWE9XNXU3d0pBRmpfcHpMSHJVQ2YtX3FaTkZ6UEVzWDVYbVVQQmFueUh5eHg1Z0h6TkxEckJ3RzR3cjdsSGV3Mnl3SU54bWIwMVc3RFQyZFUxTE9xTUUzemZZRVpsUWR4X2JVOGRsNnFYeWdVQmMzeS1qQkZOQ0ZkYml3SF9MUmRxbUtzckRKMGRPV21wZXk5TmxvaU1BTXk4NlhoNzR3WjUwRzd4NnRZYTMxOFlQUHVV0gGSAkFVX3lxTE5kbXQ4WG9hNGJjRjlLNFZGQXBSci1MQk9vQlBSM2xVekx1b2otWUFtWkRvVVFheVY3MVNCTk9TT2FITVktWlRrVDdUVkxNWFM0eUM0Sk1NVlBYOEYwTUNrclpyNlphLTljQ1NNb0NxNzJEZ194Z05SUHd2RVZhQjdTNGV3ZGRUZWpxdFZ4TnAtMExhREdGS21oNEFmdHRxU29lZ1NxbjZGRnJCTVpLZmVXU3pHZFhTMWxIMWVKeUlrLTY4SjRnNDAyMXdjZVhvemxMdFVSTkUxeTRlT2FJMW83Um9GUlZ3RW4zQk1ibnRYZ3ptZWVKUGpmT1VTZ19hSUMyVzltMkZwM0Y0YzJ4ejhodWc?oc=5",
+            "source": "ET BrandEquity",
+            "category": "Strategy"
+        },
         {
             "title": "India's luxury paradox in 2026: As affluence expands, can brands preserve exclusivity? - Exchange4Media",
             "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdU9UZWN3bFd0ako4ZVloRnJSaU9aWWNocTJ4RjhIVFgwbmJKOG04ME1mRGpiRlJSbFppUEpoSHVfSzhFZjRoSDcybHdTTUIwTmtiY19XeEs1UUZKb0xCSHBvVEtVNlFwRFlxbW1OaFlCOUtfbndXLXJVcWtfUHJ5RzlXSl9XQWVQekRuR3oxa2IyZy1ZWUYwTVFHLWFTRFZzNWdSWmV2bktrWEpOMEtlZ3Eyekhwdl9nSDVYdDZYNmxUanRKV0dyYWFJM01JUzZnSjNqV3F1cw?oc=5",
             "source": "Exchange4Media",
-            "category": "Strategy"
-        },
-        {
-            "title": "Hyatt appoints Sujatha V Kumar as regional vice president \u2013 brand and marketing for India and South West A.. - ET BrandEquity",
-            "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPcWo3ZGYzQ3lFb2d4bkhIRFdCZmpWSl9MSERYa2FCWUZxU2hsUWxkcXNXa3FLcjR1R1FfU043QWpfTVcxbmhzNlVHTm5fd1hTei14YXlJd0N2UDN2Nk5CWW1ZY2NSV0JZZUVEYVBxa1RNUUI2ak92ZmVqNVpjTjEyVnZ1b0NReHEwYlhfZ29lRy1ra2pkT2RKVHg0c3NseVB2aTRDWTlkc0dhT1F1cndHNXNYbEdaUEllNVFJRWRZd2xHLTlqTmMwZzE1V1hIVVBfbkhSSkZkUHV4cEg3YlNvLS1HYmVJMkF0OHdpREg4ZENqeV91Ty1UM3JNd21JS2VKT3FNQkQ4VGZOOUUyamc0el9WMmNfTEtQ0gGeAkFVX3lxTFBGRFZtZURMalpqeWx5RW9xdThDYS1IaVduLUdYclZLYmZyRFVFUWxKYXlrUlhtTm0zQUdkbG5CRE41a0tQeWIxZVc5dy0yTy04WXBibnBxM01aVHFzbWI3Ync4N215eFp3alg1RDducndqQkhQYnJWWDAzcVd4d09DcFhhUnh2aWdfdU0wZ3NWZnItR1ZtaV9OSzVNQW80RHpKSHlSTTBZZE0zRnRKQzBJU3BRVzA2cU5Ib3BlSVo2cG95cVhzVFVNTEI1UzRERldqdDhreGJSUWNHTm5zVEowcTRwTm16MllVc2FSTmtKclk1U0dBTXZzUVRTZzNFaGJIRzIwZWVCYkpqZHBxbzdsTzdpWVA5Yk1BeE1waHc?oc=5",
-            "source": "ET BrandEquity",
             "category": "Strategy"
         },
         {
@@ -27,9 +27,9 @@
             "category": "Strategy"
         },
         {
-            "title": "India office market 2030 - JLL",
-            "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1oTzliaGtRZG05dkZIRnd4WXdxdVFISUJhZUVYdERYU0FMb01kXzRYQk9pTjRLam42Y0wtcnVJbllMNnRoQUFhUGkyN3ljRlBKMzdxNU5pVFhLYXRjclVBSDVWNHY0dXhWMEZ1ektQWUtuZm9PUFBR?oc=5",
-            "source": "JLL",
+            "title": "Best Indian Marketing Campaigns: 6 Cases From Amul to CRED - Everything-PR",
+            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBXbEV1YkZSU1NHdS1ZR2g1cy1uNEd6UXVFcVpQanV1Unp3ZmluMGlMRzV6alpOVjBrSkNXMmNGaW5yZ3YwZHBibW9HSnYteW9wVmQwVVhGWTRVQ250VzN0RFo3QWdQVG9W?oc=5",
+            "source": "Everything-PR",
             "category": "Strategy"
         },
         {
@@ -45,34 +45,34 @@
             "category": "Retail"
         },
         {
-            "title": "From online shopping to EVs: Consumer trends that shaped India in 2026 - Business Standard",
-            "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdDR1dGZhNmhvY1EwUWJkU2diMWhQdHBpOG1XZ21fM0p1d1djTWlpV2xZQl8wUzVMbEFLaV9RQ1Z6U1lnUUR2dU9TR2FaU2JMQU5mT0JrQUsxTlhoeHNKVFM3TDYzQlNUb3R5MjdXVDZpXzRYSnNDa09fMEgwN21wMWV3ZFZXZ0pVdjNMOWlGUmtvaDJ2RG5qUHI2UHlJRGoxc24yWkFWU2RyMEtnV3BFSm90dUw4azJBem53bXc1MTBfNGc2SnE5X9IBzgFBVV95cUxNZnl0Vl9oOFdneGlxaVVuVUUxUUt0NXNzMERSNE9ILXFkWXM3VXdGeTFxcEw0YjMtUk95RnpXS2ZLUUFTSkR2Zm9USmJGY3NZNnB0UzdZMkEzWm42TndYbGFCV2pVU0N3Sm9TTllnc3hjNm5LMG5BXzg4TEV1LUlNUzFkUVhpcVRXNWlkRHkwRGdOelV5YTNrUHg2VUtTLTJucUdOOHVISzI1UEUtZ2t1ZXRjdGdWT1RPeFNsalpvUGxfUkoxMm90bnVOUmlvUQ?oc=5",
-            "source": "Business Standard",
+            "title": "The Festive Commerce Playbook: 12 Trends Driving E\u2011commerce Growth in India - NIQ",
+            "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTlAxX0Q1dVU0Y2VHSHZfSThWZWg0bmtnTnFMbkYtVmd1aWs1ZGZDSHJyNEpNVF91RmlSZmcwaUhUZXhwbFdFenJScDdTX1ZNaFZEVS1QVGgtaWNkeXpEeEhNdnItSjhXU09QSzQyZnAxVkJGQnlOUG9uRzVtTWpJSTVTV3lsdUxYbjM0MXpKY1Vqb09NX3BtUUVmVmRyNXYyOUhUZ3U5LV92ZjYxcFRmaWdvUllyNE1ZWmZSTUtYaU1JMEpZeGc0?oc=5",
+            "source": "NIQ",
             "category": "Retail"
         },
         {
-            "title": "Flipkart Reveals FlipTrends 2026 And India's E-Commerce Shifts - Passionate In Marketing",
-            "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRVJHVWxOVlppT1IyVHdRU1ZXclBacmNlYzRHMThCVERwRWxWU0pWMkdKbnJZSVBjS2gwbl9qdU83Q21QZ3pRc3FSbVdDUVRjdmprVHV5bFlGV2hvNXZYa1BzTmN0TWpRWHByQ0FsVEJkNWR3QTlLSVlOX255cllrUU8yX1VDTTUyaG5NSGliNkR1azUwQl9LZVd5Mm9FRy05ZS1UamFHZXhlNVpWVDlyRl91aTJrR2tVaU1jZnRaMGQ1NG1KOHZz?oc=5",
-            "source": "Passionate In Marketing",
+            "title": "How India Shops Online 2026 - Bain & Company",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1saVlLYy16V25zV0pGam0wU2ozVkZEUmRQVElScWszaTlqV3M0MjlKUEd3bjVEX2owd2VWcHdBQnhPWEViaGc4ZFJabnN5eGk4a3dydFBjRnZheVBFM1QtWWYzZjFiYUNNb3c?oc=5",
+            "source": "Bain & Company",
             "category": "Retail"
         }
     ],
     "learning": {
         "brand": {
-            "topic": "Zero-Party Data",
-            "desc": "Data a customer intentionally shares with a brand (e.g., via a quiz) is replacing cookies as the gold standard of targeting."
+            "topic": "De-Influencing",
+            "desc": "The trend where creators tell followers what *not* to buy. Brands must focus on product durability over hype."
         },
         "ecom": {
-            "topic": "Returnless Refunds",
-            "desc": "Amazon/Walmart now refund cheap items without asking for a return to save shipping costs. A logic shift for logistics."
+            "topic": "Visual Search",
+            "desc": "Gen Z is searching with images (Google Lens), not text. SEO now requires high-res, labeled product photography."
         }
     },
     "quiz": {
-        "q": "What is a 'Dark Post'?",
+        "q": "What is 'Share of Voice' (SOV)?",
         "options": [
-            "Unpublished targeted social ad",
-            "Negative brand review",
-            "Night-mode content"
+            "Brand visibility vs competitors",
+            "Total social shares",
+            "Volume of audio ads"
         ],
         "a": 0
     }
