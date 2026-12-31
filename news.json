@@ -1,13 +1,31 @@
 {
-    "date": "Wednesday, 30 December 2026",
+    "date": "Thursday, 31 December 2026",
     "story": {
-        "brand": "Liquid Death",
-        "campaign": "Murder Your Thirst",
-        "story": "They took the world's most boring product (water), put it in an aluminum tallboy can that looks like craft beer, and used heavy-metal marketing to make hydration cool.",
-        "lesson": "Packaging and attitude can differentiate a pure commodity.",
-        "seed": "liquid5"
+        "brand": "Oatly",
+        "campaign": "The Meta-Billboard",
+        "story": "Oatly ran billboards saying 'We spent a lot of money on this billboard to tell you about oat milk.' It broke the fourth wall of advertising, treating the consumer like an insider.",
+        "lesson": "Self-referential transparency builds instant trust.",
+        "seed": "oatly6"
     },
     "news": [
+        {
+            "title": "Bestseller India Promotes Sneha Bhatnagar To Head Of Brand Marketing For ONLY - IFAB MEDIA",
+            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9qMHZ5Tmtwako4TmEyTFRKaVZ5bG56REJqenpncGc0MDE2TmJMZG13M051RF8tN3lGcDUzenhpQXNjQVZST0F6UFMtMDQ2S1NSTXgxcVUyZUlhUUZnT0MxQjVn?oc=5",
+            "source": "IFAB MEDIA",
+            "category": "Strategy"
+        },
+        {
+            "title": "Former Harman India digital marketing head Akhil Sethi takes on fractional CMO, growth advisor role - ET BrandEquity",
+            "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOMUFsWkxGNGFmZzFXUTJSSnlqZXFtSkt6eFc3dXgwQjNIb0hFbWprYi1vUXFIenUzeW5kY1ZNVWJMVVA0dEFiMUZBTGpnOWFQUEYtZFdNNGY0bXVNWE9XNXU3d0pBRmpfcHpMSHJVQ2YtX3FaTkZ6UEVzWDVYbVVQQmFueUh5eHg1Z0h6TkxEckJ3RzR3cjdsSGV3Mnl3SU54bWIwMVc3RFQyZFUxTE9xTUUzemZZRVpsUWR4X2JVOGRsNnFYeWdVQmMzeS1qQkZOQ0ZkYml3SF9MUmRxbUtzckRKMGRPV21wZXk5TmxvaU1BTXk4NlhoNzR3WjUwRzd4NnRZYTMxOFlQUHVV0gGSAkFVX3lxTE5kbXQ4WG9hNGJjRjlLNFZGQXBSci1MQk9vQlBSM2xVekx1b2otWUFtWkRvVVFheVY3MVNCTk9TT2FITVktWlRrVDdUVkxNWFM0eUM0Sk1NVlBYOEYwTUNrclpyNlphLTljQ1NNb0NxNzJEZ194Z05SUHd2RVZhQjdTNGV3ZGRUZWpxdFZ4TnAtMExhREdGS21oNEFmdHRxU29lZ1NxbjZGRnJCTVpLZmVXU3pHZFhTMWxIMWVKeUlrLTY4SjRnNDAyMXdjZVhvemxMdFVSTkUxeTRlT2FJMW83Um9GUlZ3RW4zQk1ibnRYZ3ptZWVKUGpmT1VTZ19hSUMyVzltMkZwM0Y0YzJ4ejhodWc?oc=5",
+            "source": "ET BrandEquity",
+            "category": "Strategy"
+        },
+        {
+            "title": "Seven Campaigns That Got India Talking On Social Media In 2026 - BW Marketing World",
+            "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUFlnODh2emNYbHl3VllHbXVjeUF6VXVTVTR3U0xPNUNMQlZVcUo2cGJmMXRGblFYU0VPSkJJQVVPRm5waGV3SURkVnJlM0s0ZUIwZFR3QzM0Qnp4X0MzQ2t5QjNDLTF2aVlOaE1XWkNlWlJnUm9YTUN5eE4zSUR1THhNSnJxN2l6M1cxcVAxZEY4NV9BaTg3MHM4OXg4eFBNRnhRVVRxOEp2V2ZyVzhV?oc=5",
+            "source": "BW Marketing World",
+            "category": "Strategy"
+        },
         {
             "title": "India's luxury paradox in 2026: As affluence expands, can brands preserve exclusivity? - Exchange4Media",
             "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdU9UZWN3bFd0ako4ZVloRnJSaU9aWWNocTJ4RjhIVFgwbmJKOG04ME1mRGpiRlJSbFppUEpoSHVfSzhFZjRoSDcybHdTTUIwTmtiY19XeEs1UUZKb0xCSHBvVEtVNlFwRFlxbW1OaFlCOUtfbndXLXJVcWtfUHJ5RzlXSl9XQWVQekRuR3oxa2IyZy1ZWUYwTVFHLWFTRFZzNWdSWmV2bktrWEpOMEtlZ3Eyekhwdl9nSDVYdDZYNmxUanRKV0dyYWFJM01JUzZnSjNqV3F1cw?oc=5",
@@ -15,64 +33,46 @@
             "category": "Strategy"
         },
         {
-            "title": "Farm to fork: Sustainability should be a practice, not a marketing strategy - BusinessLine",
-            "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZk9lT1dYaXVKNUdHbU8xLURWT0xmclJqVTNNN3VXYnJnR2pyS1Q1aU1lUDQ2MnNub0RBUmtWSElwdG9rZ1M4VFVZVkZYRmdKMXpCWWNHSXFCVFNlSmRRVjUtajJDX2lIZG1xNkNtcWJ5Y095RENSTE5hYWpxSktpdUZ5cGpYSFNIUXFEX21jYUcza2RITnJaSXpZZkd0QVN5bExDdVN0b3dXQXdXa3A0UFdQQ3JJbGVlNW8tWWZ1TzF0aU5sOC1yNGdmaTlXYnVReDlBTXhUQlp0TTk5RDdzNTBRemVCR1HSAe4BQVVfeXFMTWR6ME5McFBheDRXN3BsaXZPbGs4OGQzR2M0ZGVZQ1NnYW5ldjNtenZlQVlnZ2pmMFRfSEVCQ1I4bVJaalhYT0FtYzZOVTBFbXVsUE8tVkQtdXRjbTdHT1pWblVvNnlmQV92N1BWSTYweHpfanQ4OGhPUVhhVWpPX2pMVVQ4MEtFcjUyUWRRZE90WHlueGd0SG53ZndXYjZsLVAzLWlLRFliTHJleFlyNlZubllucS1DaUE5VGJEWkliNXJ5bFZ6LUtDRVZmbEJNMEhqMEdicWpkNU5pTlNVNGZhWl8wcGNxdE5zdlh5dw?oc=5",
-            "source": "BusinessLine",
-            "category": "Strategy"
+            "title": "India E-Commerce Trends 2027: Tier 2, Quick Commerce and AI Growth - Storyboard18",
+            "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNNXk4TlVwNFoyaU1jRWZxQVNfYldhbFdXMU81eTlfczktREI3Wi01YlNEYVZTbWpWT1lLRlF1UmJqb0tPZmNfUHlfYWdYd0VuUFBwMUtIM0hHNUk4cXhiTlFWTWZSS2ZOY2tCNTdablVSay02MC1hd0ltSXpDdU13SnV4SlRkRmN5VFJjRGJud2d2LW9fXzZIYWY0RGdObXZUYVlyWXdWazNWQjdrTmV0bTJDMktJNFpzam5CWTJpWEJ5WV8ya3RyRkEtcW80b0t2a1JBZkhuNmRIdVptQkZ6dHo1cFRBWlBMUGtHZU5jbk5DTmZMSTNkS1pmanItVGtfTEZyTUNENkNENWVVbWc?oc=5",
+            "source": "Storyboard18",
+            "category": "Retail"
         },
         {
-            "title": "Hyatt appoints Sujatha V Kumar as regional vice president \u2013 brand and marketing for India and South West A.. - ET BrandEquity",
-            "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPcWo3ZGYzQ3lFb2d4bkhIRFdCZmpWSl9MSERYa2FCWUZxU2hsUWxkcXNXa3FLcjR1R1FfU043QWpfTVcxbmhzNlVHTm5fd1hTei14YXlJd0N2UDN2Nk5CWW1ZY2NSV0JZZUVEYVBxa1RNUUI2ak92ZmVqNVpjTjEyVnZ1b0NReHEwYlhfZ29lRy1ra2pkT2RKVHg0c3NseVB2aTRDWTlkc0dhT1F1cndHNXNYbEdaUEllNVFJRWRZd2xHLTlqTmMwZzE1V1hIVVBfbkhSSkZkUHV4cEg3YlNvLS1HYmVJMkF0OHdpREg4ZENqeV91Ty1UM3JNd21JS2VKT3FNQkQ4VGZOOUUyamc0el9WMmNfTEtQ0gGeAkFVX3lxTFBGRFZtZURMalpqeWx5RW9xdThDYS1IaVduLUdYclZLYmZyRFVFUWxKYXlrUlhtTm0zQUdkbG5CRE41a0tQeWIxZVc5dy0yTy04WXBibnBxM01aVHFzbWI3Ync4N215eFp3alg1RDducndqQkhQYnJWWDAzcVd4d09DcFhhUnh2aWdfdU0wZ3NWZnItR1ZtaV9OSzVNQW80RHpKSHlSTTBZZE0zRnRKQzBJU3BRVzA2cU5Ib3BlSVo2cG95cVhzVFVNTEI1UzRERldqdDhreGJSUWNHTm5zVEowcTRwTm16MllVc2FSTmtKclk1U0dBTXZzUVRTZzNFaGJIRzIwZWVCYkpqZHBxbzdsTzdpWVA5Yk1BeE1waHc?oc=5",
-            "source": "ET BrandEquity",
-            "category": "Strategy"
+            "title": "Over half of brands sold less online in 2026 even as volumes rose 20%: Unicommerce - BMI",
+            "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdXBiTlZtV29GWnNWZllwOUJ3SzJDYkZZY0xpODdlandtUGszUTZzTngyMkxRZGJ0S01xY3hrajNpUzNfc2p6TWQyblpuQWF0US15Ym9Zc21VcHhuc20wTDFRYjJETVFPWjJrV1hxUnNzOGd4NFUyVTNnY3A2VW50VVVRVVhGWFBmOFRKdk5fa3g4d2NIV1htbE1BVlVIcGJQdWlqdVdjcHFDU1hJMlpOczZLakR6U0JNb1dwaXVXMV9UMHIwZVlsWkJNOXFNeDBtNEQwZkV2V0R4Q2JfQkHSAd4BQVVfeXFMUHVwYk5WbVdvRlpzVmZZcDlCd0syQ2JGWWNMaTg3ZWp3bVBrM1E2c054MjJMUWRidEtNcWN4a2ozaVMzX3Nqek1kMm5abkFhdFEteWJvWXNtVXB4bnNtMEwxUWIyRE1RT1oya1dYcVJzczhneDRVMlUzZ2NwNlVudFVVUVVYRlhQZjhUSnZOX2t4OHdjSFdYbWxNQVZVSHBiUHVpanVXY3BxQ1NYSTJaTnM2S2pEelNCTW9XcGl1VzFfVDByMGVZbFpCTTlxTXgwbTREMGZFdldEeENiX0JB?oc=5",
+            "source": "BMI",
+            "category": "Retail"
         },
         {
-            "title": "The rise of corporate apologies as a marketing strategy - IndiaIPO",
-            "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeVEzUXJ4WGxQeTBQNzJGTDJuNkxBZHI1SmxzT2pGYzlGRENsd3BlQ1pkajU0YkNTOWF3OHY4Q1hLa1Q1bEVHbDdXcVRmMXRvZ25wZXNVZEpjRFZWZXp4QkIteFZOeTdBWnVmVWJzMUFUbnFTTFI4OWtNR3A4dm9KMUFwdWF4T2tvQ1UxWmU4STE5VkhmX2c?oc=5",
-            "source": "IndiaIPO",
-            "category": "Strategy"
+            "title": "India's e-commerce growth moves beyond festive peaks as quick commerce surges 75%: Unicommerce - MediaNews4U",
+            "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMk9qTU9TRkJmNGJtVjd5VUlybS14TlNobnRmRGlZeUlkVGlPbWxmQm15VHQ4d01OQzJ2UzFYaXZNMG5wN2JwSnVHQnpRNXRJWXRiMVhycHFJMWxMV3VBbExFNDNTZUNRU3gydDFYdjczdlJIVlNpUVlPRTJPdmktalVLcDQ2QmhzYmx5cVNRaU80eVNReU11MFpuTnZLYXRkMXlYZklPVDE0MUEwMjdrd2U2eVBJS1hYTFFuYg?oc=5",
+            "source": "MediaNews4U",
+            "category": "Retail"
         },
         {
             "title": "Flipkart\u2019s 2026 trends show smaller cities outpacing metros in e-commerce - Indian Television Dot Com",
             "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOd1U0YkRpbldBc3Y2Qk9iNm1uN0lzZWRHWFNidVNVaGZYU0UyOWZ2UFZNNUk0d0hXR2Y2M3BhUDVGNm04ODJaV2lGLW51VTk4ZV85bHdQQ3BtZ3VoNnYzZy1WTHJ5Zl93aTI0RGdMLUtJZGYwSThTakRoRHNvNy13S3Q1TG1HYkVXSkFWcGdiTFREM1Fuc2x0SFdqTTV4aDkxUjJCSllZUE1YVGo1Wnc?oc=5",
             "source": "Indian Television Dot Com",
             "category": "Retail"
-        },
-        {
-            "title": "From online shopping to EVs: Consumer trends that shaped India in 2026 - Business Standard",
-            "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdDR1dGZhNmhvY1EwUWJkU2diMWhQdHBpOG1XZ21fM0p1d1djTWlpV2xZQl8wUzVMbEFLaV9RQ1Z6U1lnUUR2dU9TR2FaU2JMQU5mT0JrQUsxTlhoeHNKVFM3TDYzQlNUb3R5MjdXVDZpXzRYSnNDa09fMEgwN21wMWV3ZFZXZ0pVdjNMOWlGUmtvaDJ2RG5qUHI2UHlJRGoxc24yWkFWU2RyMEtnV3BFSm90dUw4azJBem53bXc1MTBfNGc2SnE5X9IBzgFBVV95cUxNZnl0Vl9oOFdneGlxaVVuVUUxUUt0NXNzMERSNE9ILXFkWXM3VXdGeTFxcEw0YjMtUk95RnpXS2ZLUUFTSkR2Zm9USmJGY3NZNnB0UzdZMkEzWm42TndYbGFCV2pVU0N3Sm9TTllnc3hjNm5LMG5BXzg4TEV1LUlNUzFkUVhpcVRXNWlkRHkwRGdOelV5YTNrUHg2VUtTLTJucUdOOHVISzI1UEUtZ2t1ZXRjdGdWT1RPeFNsalpvUGxfUkoxMm90bnVOUmlvUQ?oc=5",
-            "source": "Business Standard",
-            "category": "Retail"
-        },
-        {
-            "title": "Zepto Report Reveals India's Quick Commerce Trends - Indian Retailer",
-            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTEs4UFdIZW8ybHByQ0dqRjFTeWhrbHpnSk40S3oxblRZSWtLNEZDSUV5X0dkdHJWZmRiMkFnVHNyY3BhQlRYc3JHNVJBbE5PR3I1SUFMTFhDek51TlZkekFRQThoUHRLUkhhSFJCamt0WlZGYnVaMVdCdDFpMXlQWjhsLThaN0N2c3JnVk1B?oc=5",
-            "source": "Indian Retailer",
-            "category": "Retail"
-        },
-        {
-            "title": "Indian Fashion E-Commerce Trends: BFCM Sale Pulse Report 2026 - Storyboard18",
-            "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQb1pOYTR0SVdxMGxxd01jcGotVE9MY1ZQUzN3SGZSQXN1c01senVtWlNfeWhPU3dUbXhpeXZ5TldFem91cWdxeGhzUmF1T3BSM3J1eWpYN1lRNHBrd3hxT2dFWU83Wll5UDAtZjdkWWt2c0ZCb3RMOTZHLTJKTXV4R2pOd2ZWTUE4amV2TVkxcWJxY0JBcDlOUXRIQmpWYmJDTzVFQWZPWFVrR0JiRkYwdlJBLVBYWjFDZENzSnhhcm8zVTBicHNoUVZiOVdXWVFFOFp3ZnRuWmpTdHFYZHN4UkNJVU1lZEgzOG52RnN6d29QSkVhR28xSVVycy1xVUhQbHBueVhVaW9tNjNjZFFTWg?oc=5",
-            "source": "Storyboard18",
-            "category": "Retail"
         }
     ],
     "learning": {
         "brand": {
-            "topic": "Sonic Branding",
-            "desc": "Netflix's 'Ta-dum' is worth millions. Brands are now trademarking 3-second audio cues for a screenless future."
+            "topic": "Zero-Party Data",
+            "desc": "Data a customer intentionally shares with a brand (e.g., via a quiz) is replacing cookies as the gold standard of targeting."
         },
         "ecom": {
-            "topic": "Agentic Commerce",
-            "desc": "AI bots are starting to negotiate and buy items on behalf of humans. Marketers must optimize for AI buyers."
+            "topic": "Returnless Refunds",
+            "desc": "Amazon/Walmart now refund cheap items without asking for a return to save shipping costs. A logic shift for logistics."
         }
     },
     "quiz": {
-        "q": "What does 'ROAS' stand for?",
+        "q": "What is a 'Dark Post'?",
         "options": [
-            "Return on Ad Spend",
-            "Rate of Active Sales",
-            "Revenue on Asset Shares"
+            "Unpublished targeted social ad",
+            "Negative brand review",
+            "Night-mode content"
         ],
         "a": 0
     }
