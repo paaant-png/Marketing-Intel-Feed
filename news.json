@@ -1,36 +1,42 @@
 {
-    "date": "Thursday, 31 December 2026",
+    "date": "Friday, 01 January 2027",
     "story": {
-        "brand": "Oatly",
-        "campaign": "The Meta-Billboard",
-        "story": "Oatly ran billboards saying 'We spent a lot of money on this billboard to tell you about oat milk.' It broke the fourth wall of advertising, treating the consumer like an insider.",
-        "lesson": "Self-referential transparency builds instant trust.",
-        "seed": "oatly6"
+        "brand": "Cred",
+        "campaign": "Indiranagar Ka Gunda",
+        "story": "Cred purposefully used 'anti-casting'\u2014putting a historically calm celebrity (Rahul Dravid) in an angry, chaotic role. This contrast created instant, viral meme material.",
+        "lesson": "Disruption happens when you break an established archetype.",
+        "seed": "cred2"
     },
     "news": [
         {
-            "title": "Bestseller India Promotes Sneha Bhatnagar To Head Of Brand Marketing For ONLY - IFAB MEDIA",
-            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9qMHZ5Tmtwako4TmEyTFRKaVZ5bG56REJqenpncGc0MDE2TmJMZG13M051RF8tN3lGcDUzenhpQXNjQVZST0F6UFMtMDQ2S1NSTXgxcVUyZUlhUUZnT0MxQjVn?oc=5",
-            "source": "IFAB MEDIA",
+            "title": "Asma Shaikh takes charge of marketing for JLL India's Real Estate Management Services business - Adgully",
+            "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNlBpX0JJMzRLNFNlTWZyRHFyS2ZaMEFYQWNXal9meFFsTUVJT1JjcUc5dXp1dmNJM3Q2QzRaWkJtc2hpa0ZBX1pvbl9HbWVZZm03TmJhNUUyNWlOd1hheVNuclNmVWRyLXF0UGtJYkIzLXpYcGtXUEpJdTlQT243ajVqOG1hcXNZN0lYOWk1SlVSZERVWkI5QTFsVG5NT0F6Smw4b0I4cDRRN0lvUWoyalRNQTZTcWxZT0dWNVo1ZUw3UVpkWXpv?oc=5",
+            "source": "Adgully",
             "category": "Strategy"
         },
         {
-            "title": "Former Harman India digital marketing head Akhil Sethi takes on fractional CMO, growth advisor role - ET BrandEquity",
-            "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOMUFsWkxGNGFmZzFXUTJSSnlqZXFtSkt6eFc3dXgwQjNIb0hFbWprYi1vUXFIenUzeW5kY1ZNVWJMVVA0dEFiMUZBTGpnOWFQUEYtZFdNNGY0bXVNWE9XNXU3d0pBRmpfcHpMSHJVQ2YtX3FaTkZ6UEVzWDVYbVVQQmFueUh5eHg1Z0h6TkxEckJ3RzR3cjdsSGV3Mnl3SU54bWIwMVc3RFQyZFUxTE9xTUUzemZZRVpsUWR4X2JVOGRsNnFYeWdVQmMzeS1qQkZOQ0ZkYml3SF9MUmRxbUtzckRKMGRPV21wZXk5TmxvaU1BTXk4NlhoNzR3WjUwRzd4NnRZYTMxOFlQUHVV0gGSAkFVX3lxTE5kbXQ4WG9hNGJjRjlLNFZGQXBSci1MQk9vQlBSM2xVekx1b2otWUFtWkRvVVFheVY3MVNCTk9TT2FITVktWlRrVDdUVkxNWFM0eUM0Sk1NVlBYOEYwTUNrclpyNlphLTljQ1NNb0NxNzJEZ194Z05SUHd2RVZhQjdTNGV3ZGRUZWpxdFZ4TnAtMExhREdGS21oNEFmdHRxU29lZ1NxbjZGRnJCTVpLZmVXU3pHZFhTMWxIMWVKeUlrLTY4SjRnNDAyMXdjZVhvemxMdFVSTkUxeTRlT2FJMW83Um9GUlZ3RW4zQk1ibnRYZ3ptZWVKUGpmT1VTZ19hSUMyVzltMkZwM0Y0YzJ4ejhodWc?oc=5",
-            "source": "ET BrandEquity",
+            "title": "Asma Shaikh Takes on Senior Director \u2013 Marketing Role at JLL India - MediaNews4U",
+            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcktCeElZejROd04zeTNBcXg3MWVOVWlJWV9CZlFDU2ZRT28zR2J0d3RYVDVScXdraVRPYVhwNlFyb2lUazl2TlFsTk1EMk8weGdKRVFNc216MkRtM3ZGbFVrRnFvdU5pRmdMZS1pM3R2THJfN1VwT1lXSHFnaEdBdDJycWtlemwwVzI1NVVfWDBuM2RtbFVqUg?oc=5",
+            "source": "MediaNews4U",
             "category": "Strategy"
         },
         {
-            "title": "Seven Campaigns That Got India Talking On Social Media In 2026 - BW Marketing World",
-            "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUFlnODh2emNYbHl3VllHbXVjeUF6VXVTVTR3U0xPNUNMQlZVcUo2cGJmMXRGblFYU0VPSkJJQVVPRm5waGV3SURkVnJlM0s0ZUIwZFR3QzM0Qnp4X0MzQ2t5QjNDLTF2aVlOaE1XWkNlWlJnUm9YTUN5eE4zSUR1THhNSnJxN2l6M1cxcVAxZEY4NV9BaTg3MHM4OXg4eFBNRnhRVVRxOEp2V2ZyVzhV?oc=5",
-            "source": "BW Marketing World",
+            "title": "Garima Agarwal returns to ASICS as head of brand marketing - Indian Television Dot Com",
+            "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPS3JETldhanlkcE93OUtsLVlZZ283WVBCVUFpNkpWYVVIV3pTRTlVT0VnU3gySF9YT2hiNVhLQmd5SWkxU0xlV19zS1diX0hacE9ycmpvNVJnTWluZnBPellncDZXbGt0MV8zOEhhNk9kQ3p3b3Q4X0pmbXFBZnJIbkRUUFdPLUJFQnJlNTI1dkl2a09HdDg4?oc=5",
+            "source": "Indian Television Dot Com",
             "category": "Strategy"
         },
         {
-            "title": "India's luxury paradox in 2026: As affluence expands, can brands preserve exclusivity? - Exchange4Media",
-            "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdU9UZWN3bFd0ako4ZVloRnJSaU9aWWNocTJ4RjhIVFgwbmJKOG04ME1mRGpiRlJSbFppUEpoSHVfSzhFZjRoSDcybHdTTUIwTmtiY19XeEs1UUZKb0xCSHBvVEtVNlFwRFlxbW1OaFlCOUtfbndXLXJVcWtfUHJ5RzlXSl9XQWVQekRuR3oxa2IyZy1ZWUYwTVFHLWFTRFZzNWdSWmV2bktrWEpOMEtlZ3Eyekhwdl9nSDVYdDZYNmxUanRKV0dyYWFJM01JUzZnSjNqV3F1cw?oc=5",
-            "source": "Exchange4Media",
+            "title": "JLL India appoints Asma Shaikh as Senior Director of Marketing - MediaBrief",
+            "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBLYWVZYW9aN2VhWXBpYWF0SGp4cXlKaU8wWmk5dlNFSVpJX3NGM1hPTVdhWGJmTHM2VzlfUDJvTWJ4aXNHYXpTeF9TZ2N5b3U5dlRPenFFbTFucXZncG1WSllZMFFUX09oM3lkRTN2SVFYRU9ra1BOT3BB?oc=5",
+            "source": "MediaBrief",
             "category": "Strategy"
+        },
+        {
+            "title": "Indian Ecommerce Market: Tier 2 & 3 Cities Drive 66% Of Demand Growth, Quick Commerce Volumes Jump 75% - BW Disrupt",
+            "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNY1BDY0lISGhVZTJQb25EQV9jU051X3c4c0JaeUxWa2lRWXJLXy1rTEJPVG92NldsczhnV2FMMlYzS2h2V1g3c3dfZkc3ZGtfTldNT0tYSi1WZDFtVEpmbktOc0p5OTVhMlZaNDdycWJrV1FuOFZsU1d5SENBb0NYMGZiak5lOVBUNEtlYkZ3Znlxc29kZEt2SGlkb0VDd0tDTlNhXzQ0d1ZEamVJaXp1R3Y3N0lDa0o4MEc3Qnp5eDVnU2dVMml5NkdxUlZtQ2hYUTFj?oc=5",
+            "source": "BW Disrupt",
+            "category": "Retail"
         },
         {
             "title": "India E-Commerce Trends 2027: Tier 2, Quick Commerce and AI Growth - Storyboard18",
@@ -39,40 +45,34 @@
             "category": "Retail"
         },
         {
+            "title": "India's E-commerce Shopping Patterns Shift Beyond Festive Peaks as Smaller Cities and Quick Commerce Gain Ground: Unicommerce Report - India Technology News",
+            "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQNWlxQ3dSR1NDNFlseTNPdWU3YUU5UFVCM3JqdzZqZGRFeFpRNzJRbnRmcVEwQUNrM1BrbjZOYmtTemhhYnloZC1zVFlvRE5GMDh1eXVZLTRIMUNKWUxQVFZqTUFBVHFvaHZJZVNIY3VXbTdjMkd4Wm1iU3YySGZIZF9QSzFwcEg3RVJDdDFCSWZVbzlmcGVKLWY2S1ZZNDRiejhhZkNHLVlWcnZZWkpRMmk0cDJiMXFJanJBV2Vuckw1U2x1N0pheUZncHJVMnhXX3pKdTdPV3hlalUwZ0YwOW1JTTlGVkhtai1SRWVWTWpnRGtK?oc=5",
+            "source": "India Technology News",
+            "category": "Retail"
+        },
+        {
             "title": "Over half of brands sold less online in 2026 even as volumes rose 20%: Unicommerce - BMI",
             "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdXBiTlZtV29GWnNWZllwOUJ3SzJDYkZZY0xpODdlandtUGszUTZzTngyMkxRZGJ0S01xY3hrajNpUzNfc2p6TWQyblpuQWF0US15Ym9Zc21VcHhuc20wTDFRYjJETVFPWjJrV1hxUnNzOGd4NFUyVTNnY3A2VW50VVVRVVhGWFBmOFRKdk5fa3g4d2NIV1htbE1BVlVIcGJQdWlqdVdjcHFDU1hJMlpOczZLakR6U0JNb1dwaXVXMV9UMHIwZVlsWkJNOXFNeDBtNEQwZkV2V0R4Q2JfQkHSAd4BQVVfeXFMUHVwYk5WbVdvRlpzVmZZcDlCd0syQ2JGWWNMaTg3ZWp3bVBrM1E2c054MjJMUWRidEtNcWN4a2ozaVMzX3Nqek1kMm5abkFhdFEteWJvWXNtVXB4bnNtMEwxUWIyRE1RT1oya1dYcVJzczhneDRVMlUzZ2NwNlVudFVVUVVYRlhQZjhUSnZOX2t4OHdjSFdYbWxNQVZVSHBiUHVpanVXY3BxQ1NYSTJaTnM2S2pEelNCTW9XcGl1VzFfVDByMGVZbFpCTTlxTXgwbTREMGZFdldEeENiX0JB?oc=5",
             "source": "BMI",
-            "category": "Retail"
-        },
-        {
-            "title": "India's e-commerce growth moves beyond festive peaks as quick commerce surges 75%: Unicommerce - MediaNews4U",
-            "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMk9qTU9TRkJmNGJtVjd5VUlybS14TlNobnRmRGlZeUlkVGlPbWxmQm15VHQ4d01OQzJ2UzFYaXZNMG5wN2JwSnVHQnpRNXRJWXRiMVhycHFJMWxMV3VBbExFNDNTZUNRU3gydDFYdjczdlJIVlNpUVlPRTJPdmktalVLcDQ2QmhzYmx5cVNRaU80eVNReU11MFpuTnZLYXRkMXlYZklPVDE0MUEwMjdrd2U2eVBJS1hYTFFuYg?oc=5",
-            "source": "MediaNews4U",
-            "category": "Retail"
-        },
-        {
-            "title": "Flipkart\u2019s 2026 trends show smaller cities outpacing metros in e-commerce - Indian Television Dot Com",
-            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOd1U0YkRpbldBc3Y2Qk9iNm1uN0lzZWRHWFNidVNVaGZYU0UyOWZ2UFZNNUk0d0hXR2Y2M3BhUDVGNm04ODJaV2lGLW51VTk4ZV85bHdQQ3BtZ3VoNnYzZy1WTHJ5Zl93aTI0RGdMLUtJZGYwSThTakRoRHNvNy13S3Q1TG1HYkVXSkFWcGdiTFREM1Fuc2x0SFdqTTV4aDkxUjJCSllZUE1YVGo1Wnc?oc=5",
-            "source": "Indian Television Dot Com",
             "category": "Retail"
         }
     ],
     "learning": {
         "brand": {
-            "topic": "Zero-Party Data",
-            "desc": "Data a customer intentionally shares with a brand (e.g., via a quiz) is replacing cookies as the gold standard of targeting."
+            "topic": "Sonic Branding",
+            "desc": "Netflix's 'Ta-dum' is worth millions. Brands are now trademarking 3-second audio cues for a screenless future."
         },
         "ecom": {
-            "topic": "Returnless Refunds",
-            "desc": "Amazon/Walmart now refund cheap items without asking for a return to save shipping costs. A logic shift for logistics."
+            "topic": "Agentic Commerce",
+            "desc": "AI bots are starting to negotiate and buy items on behalf of humans. Marketers must optimize for AI buyers."
         }
     },
     "quiz": {
-        "q": "What is a 'Dark Post'?",
+        "q": "What does 'ROAS' stand for?",
         "options": [
-            "Unpublished targeted social ad",
-            "Negative brand review",
-            "Night-mode content"
+            "Return on Ad Spend",
+            "Rate of Active Sales",
+            "Revenue on Asset Shares"
         ],
         "a": 0
     }
