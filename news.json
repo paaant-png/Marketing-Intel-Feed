@@ -1,11 +1,11 @@
 {
-    "date": "Friday, 01 January 2027",
+    "date": "Saturday, 02 January 2027",
     "story": {
-        "brand": "Cred",
-        "campaign": "Indiranagar Ka Gunda",
-        "story": "Cred purposefully used 'anti-casting'\u2014putting a historically calm celebrity (Rahul Dravid) in an angry, chaotic role. This contrast created instant, viral meme material.",
-        "lesson": "Disruption happens when you break an established archetype.",
-        "seed": "cred2"
+        "brand": "Nike",
+        "campaign": "Winning Isn't For Everyone",
+        "story": "In 2025, Nike moved away from 'inclusive' messaging back to 'exclusive' grit. They celebrated the ruthless obsession required to win, alienating some to deeply delight their core athletes.",
+        "lesson": "Polarizing messaging builds stronger tribes than neutral messaging.",
+        "seed": "nike3"
     },
     "news": [
         {
@@ -21,15 +21,15 @@
             "category": "Strategy"
         },
         {
-            "title": "Garima Agarwal returns to ASICS as head of brand marketing - Indian Television Dot Com",
-            "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPS3JETldhanlkcE93OUtsLVlZZ283WVBCVUFpNkpWYVVIV3pTRTlVT0VnU3gySF9YT2hiNVhLQmd5SWkxU0xlV19zS1diX0hacE9ycmpvNVJnTWluZnBPellncDZXbGt0MV8zOEhhNk9kQ3p3b3Q4X0pmbXFBZnJIbkRUUFdPLUJFQnJlNTI1dkl2a09HdDg4?oc=5",
-            "source": "Indian Television Dot Com",
+            "title": "Inside Arc\u2019teryx\u2019s AI-powered growth strategy - Think with Google India - Google Business Profile",
+            "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYklqU1VyMjVOVHZWUjZPWkFmakpiZVZJekd0ODBlLVFOTTVOejdVMXFrVVhKay1ZaDdUYlhBS0dTNjR3TExELWVFSmdtenBTODlMbHA0TXRDdVR3Mkc1N1BHWEpfRmRuTkNxYUJfUko4TUtnNlhSSFpkSFd1cl82cGJ3T3RHYTBjaEFNT3hvSFg?oc=5",
+            "source": "Google Business Profile",
             "category": "Strategy"
         },
         {
-            "title": "JLL India appoints Asma Shaikh as Senior Director of Marketing - MediaBrief",
-            "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBLYWVZYW9aN2VhWXBpYWF0SGp4cXlKaU8wWmk5dlNFSVpJX3NGM1hPTVdhWGJmTHM2VzlfUDJvTWJ4aXNHYXpTeF9TZ2N5b3U5dlRPenFFbTFucXZncG1WSllZMFFUX09oM3lkRTN2SVFYRU9ra1BOT3BB?oc=5",
-            "source": "MediaBrief",
+            "title": "Seven Campaigns That Got India Talking On Social Media In 2026 - BW Marketing World",
+            "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUFlnODh2emNYbHl3VllHbXVjeUF6VXVTVTR3U0xPNUNMQlZVcUo2cGJmMXRGblFYU0VPSkJJQVVPRm5waGV3SURkVnJlM0s0ZUIwZFR3QzM0Qnp4X0MzQ2t5QjNDLTF2aVlOaE1XWkNlWlJnUm9YTUN5eE4zSUR1THhNSnJxN2l6M1cxcVAxZEY4NV9BaTg3MHM4OXg4eFBNRnhRVVRxOEp2V2ZyVzhV?oc=5",
+            "source": "BW Marketing World",
             "category": "Strategy"
         },
         {
@@ -59,20 +59,20 @@
     ],
     "learning": {
         "brand": {
-            "topic": "Sonic Branding",
-            "desc": "Netflix's 'Ta-dum' is worth millions. Brands are now trademarking 3-second audio cues for a screenless future."
+            "topic": "Zero-Party Data",
+            "desc": "Data a customer intentionally shares with a brand (e.g., via a quiz) is replacing cookies as the gold standard of targeting."
         },
         "ecom": {
-            "topic": "Agentic Commerce",
-            "desc": "AI bots are starting to negotiate and buy items on behalf of humans. Marketers must optimize for AI buyers."
+            "topic": "Returnless Refunds",
+            "desc": "Amazon/Walmart now refund cheap items without asking for a return to save shipping costs. A logic shift for logistics."
         }
     },
     "quiz": {
-        "q": "What does 'ROAS' stand for?",
+        "q": "What is a 'Dark Post'?",
         "options": [
-            "Return on Ad Spend",
-            "Rate of Active Sales",
-            "Revenue on Asset Shares"
+            "Unpublished targeted social ad",
+            "Negative brand review",
+            "Night-mode content"
         ],
         "a": 0
     }
